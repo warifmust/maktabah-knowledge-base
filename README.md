@@ -7,6 +7,7 @@ Open-source, plug-and-play Islamic RAG knowledge bases (**Hadith, Dua, Fiqh, Taf
 | ID | Title | Category | Languages | Chunks | Embedder | Vectors | Release |
 | :--- | :--- | :--- | :--- | ---: | :--- | :--- | :--- |
 | `hisnul-muslim` | [Hisnul Muslim (Fortress of the Muslim)](kbs/dua/hisnul-muslim/README.md) | Dua | Arabic, English | 223 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`hisnul-muslim-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/hisnul-muslim-v1.0.0) |
+| `nawawi-40` | [An-Nawawi's 40 Hadith (with Commentary)](kbs/hadith/nawawi-40/README.md) | Hadith | Arabic, English | 182 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`nawawi-40-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/nawawi-40-v1.0.0) |
 
 See [`catalog.json`](catalog.json) for the machine-readable registry of all KBs.
 

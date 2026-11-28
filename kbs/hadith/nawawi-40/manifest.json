@@ -1,0 +1,30 @@
+{
+  "id": "nawawi-40",
+  "name": "An-Nawawi's 40 Hadith (with Commentary)",
+  "category": "hadith",
+  "version": "1.0.0",
+  "author": "Imam Yahya ibn Sharaf an-Nawawi",
+  "description": "Imam an-Nawawi's classic collection of 42 foundational Prophetic traditions (Arabic + English translation + scholarly commentary), OCR-extracted and chunked for RAG.",
+  "languages": ["ar", "en"],
+  "chunk_strategy": "words",
+  "chunk_count": 182,
+  "source_pages": 98,
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/nawawi-40-v1.0.0/nawawi-40-v1.0.0.jsonl.gz",
+      "size_bytes": 958914,
+      "sha256": "a3247f6e7c42ebfe1fe59f9cac2cf2ac18b73a05d687a42f930ba022f8261fe1"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/nawawi-40-v1.0.0/nawawi-40-v1.0.0.snapshot",
+      "size_bytes": 2016768,
+      "sha256": "45a2c59836277d2caa60987ff0d199ffbba0052c91ba1d743a9ad1a09e81d0cc"
+    }
+  }
+}
