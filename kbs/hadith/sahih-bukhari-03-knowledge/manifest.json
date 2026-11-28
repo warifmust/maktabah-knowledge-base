@@ -1,0 +1,30 @@
+{
+  "id": "sahih-bukhari-03-knowledge",
+  "name": "Sahih al-Bukhari - Book 3: Knowledge (Kitab al-Ilm)",
+  "category": "hadith",
+  "version": "1.0.0",
+  "author": "Imam Muhammad ibn Isma'il al-Bukhari",
+  "description": "Sahih al-Bukhari Book 3 (Kitab al-Ilm, Hadiths 59-134) with verified digital Arabic text (full harakat and isnad) and English translation.",
+  "languages": ["ar", "en"],
+  "chunk_strategy": "entries",
+  "chunk_count": 77,
+  "hadith_range": "59-134",
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-03-knowledge-v1.0.0/sahih-bukhari-03-knowledge-v1.0.0.jsonl.gz",
+      "size_bytes": 396164,
+      "sha256": "1cc7a56e61c03f7717de92f545f01a701bcd6c10d836bdf23d1bc684d499f59e"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-03-knowledge-v1.0.0/sahih-bukhari-03-knowledge-v1.0.0.snapshot",
+      "size_bytes": 908288,
+      "sha256": "104df424ec59147a6236e7bb43a4223d2f4517b0cdd78cb4952ae86f7b8b875e"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "sahih-bukhari-01-revelation",
+  "name": "Sahih al-Bukhari - Book 1: Revelation (Kitab Bad' al-Wahy)",
+  "category": "hadith",
+  "version": "1.0.0",
+  "author": "Imam Muhammad ibn Isma'il al-Bukhari",
+  "description": "Sahih al-Bukhari Book 1 (Kitab Bad' al-Wahy, Hadiths 1-7) with verified digital Arabic text (full harakat and isnad) and English translation.",
+  "languages": ["ar", "en"],
+  "chunk_strategy": "entries",
+  "chunk_count": 10,
+  "hadith_range": "1-7",
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-01-revelation-v1.0.0/sahih-bukhari-01-revelation-v1.0.0.jsonl.gz",
+      "size_bytes": 61956,
+      "sha256": "aa43f8780c196369d9ce2fe78277b431bb36b57caf0766c08b22aab49b1897ae"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-01-revelation-v1.0.0/sahih-bukhari-01-revelation-v1.0.0.snapshot",
+      "size_bytes": 199680,
+      "sha256": "364da629e4262ad8ca9a24ac3a7ef627280c5016659ad515f0c8a88c22772ce0"
+    }
+  }
+}
