@@ -1,0 +1,28 @@
+{
+  "id": "hisnul-muslim",
+  "name": "Hisnul Muslim (Fortress of the Muslim)",
+  "category": "dua",
+  "version": "1.0.0",
+  "author": "Sa'id ibn 'Ali ibn Wahf al-Qahtani",
+  "description": "Authentic daily supplications (dua & dhikr) from the Quran and Sunnah, OCR-extracted with full Arabic harakat, transliteration, English translation, and section headers.",
+  "languages": ["ar", "en"],
+  "chunk_strategy": "entries",
+  "chunk_count": 223,
+  "source_pages": 55,
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/hisnul-muslim-v1.0.0/hisnul-muslim-v1.0.0.jsonl.gz",
+      "sha256": "de664c4c5b58fd239bae0cc67da1fdd97bc37db804133c2ae46d4c97bf6a5e0a"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/hisnul-muslim-v1.0.0/hisnul-muslim-v1.0.0.snapshot",
+      "sha256": "7306a434112d35ec92cffb6f1bc2201b12a15e7728f578d4aeb30b667eb6a2fc"
+    }
+  }
+}

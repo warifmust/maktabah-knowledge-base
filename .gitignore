@@ -1,0 +1,12 @@
+# Keep large vector artifacts in GitHub Releases, not git history
+*.jsonl.gz
+*.snapshot
+*.parquet
+exports/
+
+# OS & Python
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
