@@ -1,6 +1,6 @@
 # Maktabah Knowledge Base
 
-Open-source, plug-and-play Islamic RAG knowledge bases (**Hadith, Dua, Fiqh, Tafsir**) with pre-computed vector embeddings ready to import into **Qdrant**, **Postgres (`pgvector`)**, **ChromaDB**, **`sqlite-vec`**, **Agenta**, or any vector database — with **zero re-embedding**.
+Open-source, plug-and-play Islamic RAG knowledge bases (**Hadith, Dua, Fiqh, Tafsir**) with pre-computed vector embeddings ready to import into **Qdrant**, **Postgres (`pgvector`)**, **ChromaDB**, **`sqlite-vec`**, **Agenta**, or any vector database, with **zero re-embedding**.
 
 ## Available Knowledge Bases
 
@@ -17,18 +17,18 @@ See [`catalog.json`](catalog.json) for the machine-readable registry of all KBs.
 
 Pre-computed vectors are bound to the **exact embedding model and dimension** listed in each KB's `manifest.json`.
 - To search a KB **without re-embedding**, embed user queries with the **same model and dimension** (e.g., `openai/text-embedding-3-large` with `dimensions: 1024`).
-- Want to use a different model (e.g. local `BAAI/bge-m3`)? Every `.jsonl.gz` bundle also contains the clean, pre-chunked UTF-8 Arabic + English text and metadata, so you can re-embed it directly with your preferred model.
+- Want to use a different model (e.g., local `BAAI/bge-m3`)? Every `.jsonl.gz` bundle also contains the clean, pre-chunked UTF-8 Arabic + English text and metadata, so you can re-embed it directly with your preferred model.
 
 ---
 
 ## How to Import (Plug-and-Play)
 
-All importer scripts accept either a **local `.jsonl.gz` file** or a **direct GitHub Release HTTPS URL**.
+All importer scripts accept either a **local `.jsonl.gz` file** or a **direct GitHub Release HTTPS URL**. Replace `<host>`, `<port>`, `<username>`, `<password>`, and `<database>` with your own values (for example `localhost` or your server IP).
 
 ### 1. Qdrant
 **Fastest (1-command `.snapshot` restore, zero Python needed):**
 ```bash
-curl -X PUT "http://localhost:6333/collections/agenta_kb_hisnul-muslim/snapshots/recover" \
+curl -X PUT "http://<host>:<port>/collections/agenta_kb_hisnul-muslim/snapshots/recover" \
   -H "Content-Type: application/json" \
   -d '{"location": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/hisnul-muslim-v1.0.0/hisnul-muslim-v1.0.0.snapshot"}'
 ```
@@ -37,7 +37,7 @@ curl -X PUT "http://localhost:6333/collections/agenta_kb_hisnul-muslim/snapshots
 ```bash
 python3 scripts/import_qdrant.py \
   https://github.com/warifmust/maktabah-knowledge-base/releases/download/hisnul-muslim-v1.0.0/hisnul-muslim-v1.0.0.jsonl.gz \
-  --url http://127.0.0.1:6333
+  --url http://<host>:<port>
 ```
 
 ---
@@ -47,14 +47,14 @@ python3 scripts/import_qdrant.py \
 ```bash
 python3 scripts/import_pgvector.py \
   https://github.com/warifmust/maktabah-knowledge-base/releases/download/hisnul-muslim-v1.0.0/hisnul-muslim-v1.0.0.jsonl.gz \
-  --database-url "postgres://agenta:password@127.0.0.1:5432/agenta"
+  --database-url "postgres://<username>:<password>@<host>:<port>/<database>"
 ```
 
 **Or directly into a `pgvector` Docker container (no local `psql` needed):**
 ```bash
 python3 scripts/import_pgvector.py \
   https://github.com/warifmust/maktabah-knowledge-base/releases/download/hisnul-muslim-v1.0.0/hisnul-muslim-v1.0.0.jsonl.gz \
-  --docker-container pgvector --user agenta --db agenta
+  --docker-container <container> --user <username> --db <database>
 ```
 
 ---
@@ -71,7 +71,7 @@ python3 scripts/import_chroma.py \
 # Or remote Chroma server:
 python3 scripts/import_chroma.py \
   https://github.com/warifmust/maktabah-knowledge-base/releases/download/hisnul-muslim-v1.0.0/hisnul-muslim-v1.0.0.jsonl.gz \
-  --host 127.0.0.1 --port 8000
+  --host <host> --port <port>
 ```
 
 ---
@@ -104,6 +104,36 @@ with gzip.open("hisnul-muslim-v1.0.0.jsonl.gz", "rt", encoding="utf-8") as f:
 
 ---
 
+## How These Knowledge Bases Are Built (Process Flow)
+
+Every knowledge base in this repository goes through a verified ingestion, grounding, and packaging pipeline powered by [Agenta](https://github.com/warifmust/agenta) before release:
+
+```text
+Source PDF (Islamic text)
+  └─▶ 1. Prepare & Trim       (remove cover/intro/transliteration-guide pages)
+        └─▶ 2. Vision OCR     (clean UTF-8 Arabic with full harakat + English)
+              └─▶ 3. Chunk & Embed  (Agenta RAG -> pgvector, 1024-dim Cosine)
+                    └─▶ 4. Grounding & QA   (test with an Agenta agent)
+                          └─▶ 5. Export & Verify  (.jsonl.gz + Qdrant .snapshot + SHA-256)
+                                └─▶ 6. Publish Release  (GitHub Releases + catalog.json)
+```
+
+1. **Source Preparation:** Trim non-content pages (covers, tables of contents, transliteration guides) so only authentic source material and commentary are indexed.
+2. **Vision OCR for Arabic Accuracy:** Plain PDF text extractors often scramble RTL Arabic letters or drop harakat. Each page is rendered and extracted via vision OCR (`agenta knowledge add --ocr ...`) with a page-1 preview check before processing the full book.
+3. **Structure-Aware Chunking & Embedding (Agenta RAG):**
+   - Numbered collections (e.g., *Hisnul Muslim*) use `--chunk-strategy entries` so each supplication stays atomic with its section header attached.
+   - Multi-page commentary books (e.g., *An-Nawawi's 40 Hadith*) use `--chunk-strategy words` (350 words, 40-word overlap).
+   - Chunks are embedded into `pgvector` using `openai/text-embedding-3-large` (`1024`-dim, Cosine).
+4. **Grounding & Retrieval QA (Agenta Agent):** Before publishing, each KB is attached to a dedicated Agenta agent and tested against:
+   - Exact Arabic + harakat and translation fidelity with page citations
+   - Synonym and spelling variations (e.g., *sujud* / *sujood*)
+   - Cross-lingual queries (e.g., Malay or Arabic queries against English + Arabic KBs)
+   - Out-of-scope anti-hallucination checks (confirming the agent refuses to fabricate)
+5. **Portable Export & Cross-DB Verification:** Exported from `pgvector` into a database-agnostic `.jsonl.gz` bundle, imported into **Qdrant** (zero re-embedding) to verify cross-DB portability and generate a 1-command `.snapshot`.
+6. **Release & Catalog Update:** Heavy vector artifacts are uploaded to GitHub Releases with SHA-256 checksums, and `manifest.json` + `catalog.json` are updated in `git`.
+
+---
+
 ## How to Export & Publish a New KB
 
 1. **Export from `pgvector`:**
@@ -112,7 +142,7 @@ with gzip.open("hisnul-muslim-v1.0.0.jsonl.gz", "rt", encoding="utf-8") as f:
    ```
 2. **(Optional) Generate a Qdrant `.snapshot`:**
    ```bash
-   python3 scripts/import_qdrant.py exports/<kb-name>-v1.0.0.jsonl.gz --url http://127.0.0.1:6333 --snapshot
+   python3 scripts/import_qdrant.py exports/<kb-name>-v1.0.0.jsonl.gz --url http://<host>:<port> --snapshot
    ```
 3. **Add metadata to git:**
    - Create `kbs/<category>/<kb-id>/manifest.json` (following [`schemas/manifest.schema.json`](schemas/manifest.schema.json)) and `README.md`.
@@ -143,6 +173,9 @@ maktabah-knowledge-base/
     │       ├── manifest.json
     │       └── README.md
     ├── hadith/
+    │   └── nawawi-40/
+    │       ├── manifest.json
+    │       └── README.md
     ├── fiqh/
     └── tafsir/
 ```

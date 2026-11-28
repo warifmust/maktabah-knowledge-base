@@ -23,7 +23,7 @@ who said: I heard the Messenger of Allah (ﷺ) say:
 
 ### Qdrant (1-command snapshot restore)
 ```bash
-curl -X PUT "http://localhost:6333/collections/agenta_kb_nawawi-40/snapshots/recover" \
+curl -X PUT "http://<host>:<port>/collections/agenta_kb_nawawi-40/snapshots/recover" \
   -H "Content-Type: application/json" \
   -d '{"location": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/nawawi-40-v1.0.0/nawawi-40-v1.0.0.snapshot"}'
 ```
@@ -32,14 +32,14 @@ curl -X PUT "http://localhost:6333/collections/agenta_kb_nawawi-40/snapshots/rec
 ```bash
 python3 scripts/import_qdrant.py \
   https://github.com/warifmust/maktabah-knowledge-base/releases/download/nawawi-40-v1.0.0/nawawi-40-v1.0.0.jsonl.gz \
-  --url http://127.0.0.1:6333
+  --url http://<host>:<port>
 ```
 
 ### Postgres / `pgvector` (Agenta-compatible)
 ```bash
 python3 scripts/import_pgvector.py \
   https://github.com/warifmust/maktabah-knowledge-base/releases/download/nawawi-40-v1.0.0/nawawi-40-v1.0.0.jsonl.gz \
-  --database-url "postgres://agenta:password@127.0.0.1:5432/agenta"
+  --database-url "postgres://<username>:<password>@<host>:<port>/<database>"
 ```
 
 ### ChromaDB / `sqlite-vec`
