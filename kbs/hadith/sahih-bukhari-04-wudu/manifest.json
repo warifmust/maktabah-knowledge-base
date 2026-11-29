@@ -1,0 +1,30 @@
+{
+  "id": "sahih-bukhari-04-wudu",
+  "name": "Sahih al-Bukhari - Book 4: Ablutions (Kitab al-Wudu)",
+  "category": "hadith",
+  "version": "1.0.0",
+  "author": "Imam Muhammad ibn Isma'il al-Bukhari",
+  "description": "Sahih al-Bukhari Book 4 (Kitab al-Wudu, Hadiths 135-247) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+  "languages": ["ar", "en"],
+  "chunk_strategy": "entries",
+  "chunk_count": 113,
+  "hadith_range": "135-247",
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-04-wudu-v1.0.0/sahih-bukhari-04-wudu-v1.0.0.jsonl.gz",
+      "size_bytes": 559100,
+      "sha256": "a82df0af1df0a99eaecc9386dfeaba385988acc5430a3adad99bd0bc605d389f"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-04-wudu-v1.0.0/sahih-bukhari-04-wudu-v1.0.0.snapshot",
+      "size_bytes": 1256960,
+      "sha256": "5aa4c14c88d2b5989ad5a506d9bdcc383ef0aded86f9ea509100e86243010366"
+    }
+  }
+}

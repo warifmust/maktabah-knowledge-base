@@ -18,13 +18,13 @@
   "artifacts": {
     "jsonl_gz": {
       "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-02-belief-v1.0.0/sahih-bukhari-02-belief-v1.0.0.jsonl.gz",
-      "size_bytes": 257126,
-      "sha256": "910e708b8b5b378b03cb7e8868c8cf7c9b0a06a7d28cbb557f54adad0f701481"
+      "size_bytes": 259483,
+      "sha256": "e1e34e3f1867427ce63c213ec14c80ce3e8b33eed714395f5bdcbcded38e5238"
     },
     "qdrant_snapshot": {
       "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-02-belief-v1.0.0/sahih-bukhari-02-belief-v1.0.0.snapshot",
-      "size_bytes": 596480,
-      "sha256": "1fa870582f55217ee3b590379058649c071614890fa93567fb42c8183d1b95ae"
+      "size_bytes": 946688,
+      "sha256": "e453b8cea4e1cb630f935e2669c17d45df8eddee9ceb2f05e89b393daad2b4da"
     }
   }
 }

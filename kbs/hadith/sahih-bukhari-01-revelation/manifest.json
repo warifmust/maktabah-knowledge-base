@@ -18,13 +18,13 @@
   "artifacts": {
     "jsonl_gz": {
       "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-01-revelation-v1.0.0/sahih-bukhari-01-revelation-v1.0.0.jsonl.gz",
-      "size_bytes": 61956,
-      "sha256": "aa43f8780c196369d9ce2fe78277b431bb36b57caf0766c08b22aab49b1897ae"
+      "size_bytes": 62504,
+      "sha256": "8c32b1ebf86e6dfe5988497ae0f6899ca5ebeb3b98fe5946220f3e2b2d360454"
     },
     "qdrant_snapshot": {
       "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-01-revelation-v1.0.0/sahih-bukhari-01-revelation-v1.0.0.snapshot",
-      "size_bytes": 199680,
-      "sha256": "364da629e4262ad8ca9a24ac3a7ef627280c5016659ad515f0c8a88c22772ce0"
+      "size_bytes": 312320,
+      "sha256": "4a433bcb4d2424838ae439dab491aea2f49ff57bdce8efa07292316e0126d82b"
     }
   }
 }

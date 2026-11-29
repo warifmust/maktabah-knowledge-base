@@ -11,8 +11,15 @@ Open-source, plug-and-play Islamic RAG knowledge bases (**Hadith, Dua, Fiqh, Taf
 | `sahih-bukhari-01-revelation` | [Sahih al-Bukhari, Book 1: Revelation (1-7)](kbs/hadith/sahih-bukhari-01-revelation/README.md) | Hadith | Arabic, English | 10 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`sahih-bukhari-01-revelation-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-01-revelation-v1.0.0) |
 | `sahih-bukhari-02-belief` | [Sahih al-Bukhari, Book 2: Belief (8-58)](kbs/hadith/sahih-bukhari-02-belief/README.md) | Hadith | Arabic, English | 51 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`sahih-bukhari-02-belief-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-02-belief-v1.0.0) |
 | `sahih-bukhari-03-knowledge` | [Sahih al-Bukhari, Book 3: Knowledge (59-134)](kbs/hadith/sahih-bukhari-03-knowledge/README.md) | Hadith | Arabic, English | 77 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`sahih-bukhari-03-knowledge-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-03-knowledge-v1.0.0) |
+| `sahih-bukhari-04-wudu` | [Sahih al-Bukhari, Book 4: Ablutions / Wudu (135-247)](kbs/hadith/sahih-bukhari-04-wudu/README.md) | Hadith | Arabic, English | 113 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`sahih-bukhari-04-wudu-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-04-wudu-v1.0.0) |
 
-See [`catalog.json`](catalog.json) for the machine-readable registry of all KBs.
+See [`catalog.json`](catalog.json) for the machine-readable registry of all KBs, and [`docs/SETUP_GUIDE.md`](docs/SETUP_GUIDE.md) for a step-by-step walkthrough with **Qdrant + n8n**.
+
+## Compatible Agents & Platforms
+
+- **No-code / native RAG platforms:** n8n, Agenta, Dify, Flowise, Open WebUI, AnythingLLM
+- **Code-based agent frameworks:** LangChain, LlamaIndex, Strands, CrewAI, PydanticAI, Vercel AI SDK, or custom RAG apps
+- **Note:** Desktop/coding agents (Claude Desktop, Codex, Gemini CLI) do not connect directly to vector databases out of the box and require an MCP server wrapper in front of the DB.
 
 ---
 

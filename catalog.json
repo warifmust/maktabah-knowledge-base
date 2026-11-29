@@ -65,7 +65,7 @@
       "name": "Sahih al-Bukhari - Book 1: Revelation (Kitab Bad' al-Wahy)",
       "category": "hadith",
       "version": "1.0.0",
-      "description": "Sahih al-Bukhari Book 1 (Kitab Bad' al-Wahy, Hadiths 1-7) with verified digital Arabic text (full harakat and isnad) and English translation.",
+      "description": "Sahih al-Bukhari Book 1 (Kitab Bad' al-Wahy, Hadiths 1-7) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
       "languages": ["ar", "en"],
       "chunk_count": 10,
       "embedding": {
@@ -79,13 +79,13 @@
       "artifacts": {
         "jsonl_gz": {
           "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-01-revelation-v1.0.0/sahih-bukhari-01-revelation-v1.0.0.jsonl.gz",
-          "size_bytes": 61956,
-          "sha256": "aa43f8780c196369d9ce2fe78277b431bb36b57caf0766c08b22aab49b1897ae"
+          "size_bytes": 62504,
+          "sha256": "8c32b1ebf86e6dfe5988497ae0f6899ca5ebeb3b98fe5946220f3e2b2d360454"
         },
         "qdrant_snapshot": {
           "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-01-revelation-v1.0.0/sahih-bukhari-01-revelation-v1.0.0.snapshot",
-          "size_bytes": 199680,
-          "sha256": "364da629e4262ad8ca9a24ac3a7ef627280c5016659ad515f0c8a88c22772ce0"
+          "size_bytes": 312320,
+          "sha256": "4a433bcb4d2424838ae439dab491aea2f49ff57bdce8efa07292316e0126d82b"
         }
       }
     },
@@ -94,7 +94,7 @@
       "name": "Sahih al-Bukhari - Book 2: Belief (Kitab al-Iman)",
       "category": "hadith",
       "version": "1.0.0",
-      "description": "Sahih al-Bukhari Book 2 (Kitab al-Iman, Hadiths 8-58) with verified digital Arabic text (full harakat and isnad) and English translation.",
+      "description": "Sahih al-Bukhari Book 2 (Kitab al-Iman, Hadiths 8-58) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
       "languages": ["ar", "en"],
       "chunk_count": 51,
       "embedding": {
@@ -108,13 +108,13 @@
       "artifacts": {
         "jsonl_gz": {
           "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-02-belief-v1.0.0/sahih-bukhari-02-belief-v1.0.0.jsonl.gz",
-          "size_bytes": 257126,
-          "sha256": "910e708b8b5b378b03cb7e8868c8cf7c9b0a06a7d28cbb557f54adad0f701481"
+          "size_bytes": 259483,
+          "sha256": "e1e34e3f1867427ce63c213ec14c80ce3e8b33eed714395f5bdcbcded38e5238"
         },
         "qdrant_snapshot": {
           "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-02-belief-v1.0.0/sahih-bukhari-02-belief-v1.0.0.snapshot",
-          "size_bytes": 596480,
-          "sha256": "1fa870582f55217ee3b590379058649c071614890fa93567fb42c8183d1b95ae"
+          "size_bytes": 946688,
+          "sha256": "e453b8cea4e1cb630f935e2669c17d45df8eddee9ceb2f05e89b393daad2b4da"
         }
       }
     },
@@ -123,7 +123,7 @@
       "name": "Sahih al-Bukhari - Book 3: Knowledge (Kitab al-Ilm)",
       "category": "hadith",
       "version": "1.0.0",
-      "description": "Sahih al-Bukhari Book 3 (Kitab al-Ilm, Hadiths 59-134) with verified digital Arabic text (full harakat and isnad) and English translation.",
+      "description": "Sahih al-Bukhari Book 3 (Kitab al-Ilm, Hadiths 59-134) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
       "languages": ["ar", "en"],
       "chunk_count": 77,
       "embedding": {
@@ -137,13 +137,42 @@
       "artifacts": {
         "jsonl_gz": {
           "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-03-knowledge-v1.0.0/sahih-bukhari-03-knowledge-v1.0.0.jsonl.gz",
-          "size_bytes": 396164,
-          "sha256": "1cc7a56e61c03f7717de92f545f01a701bcd6c10d836bdf23d1bc684d499f59e"
+          "size_bytes": 399862,
+          "sha256": "ed8456c5b2f8dce0f81929bf059c05a8d6261096f8c6968b97d3b37dff4007d0"
         },
         "qdrant_snapshot": {
           "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-03-knowledge-v1.0.0/sahih-bukhari-03-knowledge-v1.0.0.snapshot",
-          "size_bytes": 908288,
-          "sha256": "104df424ec59147a6236e7bb43a4223d2f4517b0cdd78cb4952ae86f7b8b875e"
+          "size_bytes": 1463296,
+          "sha256": "05ab0b185c0b3fbd313934caac01d2c3096242e01f95df8b759a8d04d7bf8266"
+        }
+      }
+    },
+    {
+      "id": "sahih-bukhari-04-wudu",
+      "name": "Sahih al-Bukhari - Book 4: Ablutions (Kitab al-Wudu)",
+      "category": "hadith",
+      "version": "1.0.0",
+      "description": "Sahih al-Bukhari Book 4 (Kitab al-Wudu, Hadiths 135-247) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+      "languages": ["ar", "en"],
+      "chunk_count": 113,
+      "embedding": {
+        "model": "openai/text-embedding-3-large",
+        "provider_hint": "openrouter:openai/text-embedding-3-large",
+        "dimension": 1024,
+        "distance": "cosine"
+      },
+      "manifest_path": "kbs/hadith/sahih-bukhari-04-wudu/manifest.json",
+      "release_tag": "sahih-bukhari-04-wudu-v1.0.0",
+      "artifacts": {
+        "jsonl_gz": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-04-wudu-v1.0.0/sahih-bukhari-04-wudu-v1.0.0.jsonl.gz",
+          "size_bytes": 559100,
+          "sha256": "a82df0af1df0a99eaecc9386dfeaba385988acc5430a3adad99bd0bc605d389f"
+        },
+        "qdrant_snapshot": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-04-wudu-v1.0.0/sahih-bukhari-04-wudu-v1.0.0.snapshot",
+          "size_bytes": 1256960,
+          "sha256": "5aa4c14c88d2b5989ad5a506d9bdcc383ef0aded86f9ea509100e86243010366"
         }
       }
     }

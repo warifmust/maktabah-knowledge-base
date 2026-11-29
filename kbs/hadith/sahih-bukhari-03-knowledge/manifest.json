@@ -18,13 +18,13 @@
   "artifacts": {
     "jsonl_gz": {
       "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-03-knowledge-v1.0.0/sahih-bukhari-03-knowledge-v1.0.0.jsonl.gz",
-      "size_bytes": 396164,
-      "sha256": "1cc7a56e61c03f7717de92f545f01a701bcd6c10d836bdf23d1bc684d499f59e"
+      "size_bytes": 399862,
+      "sha256": "ed8456c5b2f8dce0f81929bf059c05a8d6261096f8c6968b97d3b37dff4007d0"
     },
     "qdrant_snapshot": {
       "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-03-knowledge-v1.0.0/sahih-bukhari-03-knowledge-v1.0.0.snapshot",
-      "size_bytes": 908288,
-      "sha256": "104df424ec59147a6236e7bb43a4223d2f4517b0cdd78cb4952ae86f7b8b875e"
+      "size_bytes": 1463296,
+      "sha256": "05ab0b185c0b3fbd313934caac01d2c3096242e01f95df8b759a8d04d7bf8266"
     }
   }
 }
