@@ -1,0 +1,30 @@
+{
+  "id": "sahih-bukhari-06-hayd",
+  "name": "Sahih al-Bukhari - Book 6: Menstrual Periods (Kitab al-Hayd)",
+  "category": "hadith",
+  "version": "1.0.0",
+  "author": "Imam Muhammad ibn Isma'il al-Bukhari",
+  "description": "Sahih al-Bukhari Book 6 (Kitab al-Hayd, Hadiths 294-333) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+  "languages": ["ar", "en"],
+  "chunk_strategy": "entries",
+  "chunk_count": 37,
+  "hadith_range": "294-333",
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-06-hayd-v1.0.0/sahih-bukhari-06-hayd-v1.0.0.jsonl.gz",
+      "size_bytes": 184600,
+      "sha256": "fdedb445a970a5cfc41f04feea6ecdab1be941fe4b4c09eecf6ce45076f24140"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-06-hayd-v1.0.0/sahih-bukhari-06-hayd-v1.0.0.snapshot",
+      "size_bytes": 461312,
+      "sha256": "6b281b8df7adde935075ed688d001811d260980310ae2861f81758d1c0923f57"
+    }
+  }
+}

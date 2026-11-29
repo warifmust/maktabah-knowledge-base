@@ -175,6 +175,93 @@
           "sha256": "5aa4c14c88d2b5989ad5a506d9bdcc383ef0aded86f9ea509100e86243010366"
         }
       }
+    },
+    {
+      "id": "sahih-bukhari-05-ghusl",
+      "name": "Sahih al-Bukhari - Book 5: Bathing (Kitab al-Ghusl)",
+      "category": "hadith",
+      "version": "1.0.0",
+      "description": "Sahih al-Bukhari Book 5 (Kitab al-Ghusl, Hadiths 248-293) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+      "languages": ["ar", "en"],
+      "chunk_count": 46,
+      "embedding": {
+        "model": "openai/text-embedding-3-large",
+        "provider_hint": "openrouter:openai/text-embedding-3-large",
+        "dimension": 1024,
+        "distance": "cosine"
+      },
+      "manifest_path": "kbs/hadith/sahih-bukhari-05-ghusl/manifest.json",
+      "release_tag": "sahih-bukhari-05-ghusl-v1.0.0",
+      "artifacts": {
+        "jsonl_gz": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-05-ghusl-v1.0.0/sahih-bukhari-05-ghusl-v1.0.0.jsonl.gz",
+          "size_bytes": 224171,
+          "sha256": "d770401a2451e3a9c82eaf44a94859b5bef63cba4f69c4c9f78544e6973c7ad0"
+        },
+        "qdrant_snapshot": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-05-ghusl-v1.0.0/sahih-bukhari-05-ghusl-v1.0.0.snapshot",
+          "size_bytes": 543232,
+          "sha256": "f766c0bbf262e4c49ddf864e8b447e0390358bfdeaad50950159c0ac4143a53c"
+        }
+      }
+    },
+    {
+      "id": "sahih-bukhari-06-hayd",
+      "name": "Sahih al-Bukhari - Book 6: Menstrual Periods (Kitab al-Hayd)",
+      "category": "hadith",
+      "version": "1.0.0",
+      "description": "Sahih al-Bukhari Book 6 (Kitab al-Hayd, Hadiths 294-333) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+      "languages": ["ar", "en"],
+      "chunk_count": 37,
+      "embedding": {
+        "model": "openai/text-embedding-3-large",
+        "provider_hint": "openrouter:openai/text-embedding-3-large",
+        "dimension": 1024,
+        "distance": "cosine"
+      },
+      "manifest_path": "kbs/hadith/sahih-bukhari-06-hayd/manifest.json",
+      "release_tag": "sahih-bukhari-06-hayd-v1.0.0",
+      "artifacts": {
+        "jsonl_gz": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-06-hayd-v1.0.0/sahih-bukhari-06-hayd-v1.0.0.jsonl.gz",
+          "size_bytes": 184600,
+          "sha256": "fdedb445a970a5cfc41f04feea6ecdab1be941fe4b4c09eecf6ce45076f24140"
+        },
+        "qdrant_snapshot": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-06-hayd-v1.0.0/sahih-bukhari-06-hayd-v1.0.0.snapshot",
+          "size_bytes": 461312,
+          "sha256": "6b281b8df7adde935075ed688d001811d260980310ae2861f81758d1c0923f57"
+        }
+      }
+    },
+    {
+      "id": "sahih-bukhari-07-tayammum",
+      "name": "Sahih al-Bukhari - Book 7: Tayammum (Kitab at-Tayammum)",
+      "category": "hadith",
+      "version": "1.0.0",
+      "description": "Sahih al-Bukhari Book 7 (Kitab at-Tayammum, Hadiths 334-348) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+      "languages": ["ar", "en"],
+      "chunk_count": 16,
+      "embedding": {
+        "model": "openai/text-embedding-3-large",
+        "provider_hint": "openrouter:openai/text-embedding-3-large",
+        "dimension": 1024,
+        "distance": "cosine"
+      },
+      "manifest_path": "kbs/hadith/sahih-bukhari-07-tayammum/manifest.json",
+      "release_tag": "sahih-bukhari-07-tayammum-v1.0.0",
+      "artifacts": {
+        "jsonl_gz": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-07-tayammum-v1.0.0/sahih-bukhari-07-tayammum-v1.0.0.jsonl.gz",
+          "size_bytes": 86974,
+          "sha256": "ad11686748b7ac26f918f132aec0c9f806f90b8dc184dc6283e4350ee15ec31c"
+        },
+        "qdrant_snapshot": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-07-tayammum-v1.0.0/sahih-bukhari-07-tayammum-v1.0.0.snapshot",
+          "size_bytes": 248832,
+          "sha256": "59a215bcf0e38687af381d95d3786e0800893a9cacd21531c945b71d2fc78325"
+        }
+      }
     }
   ]
 }

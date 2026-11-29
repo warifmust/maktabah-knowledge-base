@@ -1,0 +1,30 @@
+{
+  "id": "sahih-bukhari-05-ghusl",
+  "name": "Sahih al-Bukhari - Book 5: Bathing (Kitab al-Ghusl)",
+  "category": "hadith",
+  "version": "1.0.0",
+  "author": "Imam Muhammad ibn Isma'il al-Bukhari",
+  "description": "Sahih al-Bukhari Book 5 (Kitab al-Ghusl, Hadiths 248-293) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+  "languages": ["ar", "en"],
+  "chunk_strategy": "entries",
+  "chunk_count": 46,
+  "hadith_range": "248-293",
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-05-ghusl-v1.0.0/sahih-bukhari-05-ghusl-v1.0.0.jsonl.gz",
+      "size_bytes": 224171,
+      "sha256": "d770401a2451e3a9c82eaf44a94859b5bef63cba4f69c4c9f78544e6973c7ad0"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-05-ghusl-v1.0.0/sahih-bukhari-05-ghusl-v1.0.0.snapshot",
+      "size_bytes": 543232,
+      "sha256": "f766c0bbf262e4c49ddf864e8b447e0390358bfdeaad50950159c0ac4143a53c"
+    }
+  }
+}

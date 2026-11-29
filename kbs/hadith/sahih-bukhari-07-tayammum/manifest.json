@@ -1,0 +1,30 @@
+{
+  "id": "sahih-bukhari-07-tayammum",
+  "name": "Sahih al-Bukhari - Book 7: Tayammum (Kitab at-Tayammum)",
+  "category": "hadith",
+  "version": "1.0.0",
+  "author": "Imam Muhammad ibn Isma'il al-Bukhari",
+  "description": "Sahih al-Bukhari Book 7 (Kitab at-Tayammum, Hadiths 334-348) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+  "languages": ["ar", "en"],
+  "chunk_strategy": "entries",
+  "chunk_count": 16,
+  "hadith_range": "334-348",
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-07-tayammum-v1.0.0/sahih-bukhari-07-tayammum-v1.0.0.jsonl.gz",
+      "size_bytes": 86974,
+      "sha256": "ad11686748b7ac26f918f132aec0c9f806f90b8dc184dc6283e4350ee15ec31c"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-07-tayammum-v1.0.0/sahih-bukhari-07-tayammum-v1.0.0.snapshot",
+      "size_bytes": 248832,
+      "sha256": "59a215bcf0e38687af381d95d3786e0800893a9cacd21531c945b71d2fc78325"
+    }
+  }
+}
