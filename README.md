@@ -16,7 +16,7 @@ Open-source, plug-and-play Islamic RAG knowledge bases (**Hadith, Dua, Fiqh, Taf
 | `sahih-bukhari-06-hayd` | [Sahih al-Bukhari, Book 6: Menstrual Periods / Hayd (294-333)](kbs/hadith/sahih-bukhari-06-hayd/README.md) | Hadith | Arabic, English | 37 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`sahih-bukhari-06-hayd-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-06-hayd-v1.0.0) |
 | `sahih-bukhari-07-tayammum` | [Sahih al-Bukhari, Book 7: Tayammum (334-348)](kbs/hadith/sahih-bukhari-07-tayammum/README.md) | Hadith | Arabic, English | 16 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`sahih-bukhari-07-tayammum-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-07-tayammum-v1.0.0) |
 
-See [`catalog.json`](catalog.json) for the machine-readable registry of all KBs, and [`docs/SETUP_GUIDE.md`](docs/SETUP_GUIDE.md) for a step-by-step walkthrough with **Qdrant + n8n**.
+See [`catalog.json`](catalog.json) for the machine-readable registry of all KBs, and [`SETUP_GUIDE.md`](SETUP_GUIDE.md) for a step-by-step walkthrough with **Qdrant + n8n**.
 
 ## Compatible Agents & Platforms
 

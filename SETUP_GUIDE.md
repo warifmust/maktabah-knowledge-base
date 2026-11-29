@@ -10,12 +10,16 @@
 
 Instead of every developer spending time cleaning PDFs, fixing broken Arabic OCR, chunking books, and paying to embed the same Islamic texts over and over, you download a verified bundle and plug it straight into your own vector database with **zero re-embedding**.
 
-### Currently Available (5 KBs)
+### Currently Available (9 KBs)
 - `hisnul-muslim` (Dua, 223 chunks)
 - `nawawi-40` (Hadith + commentary, 182 chunks)
 - `sahih-bukhari-01-revelation` (Book 1, Hadiths 1-7, 10 chunks)
 - `sahih-bukhari-02-belief` (Book 2, Hadiths 8-58, 51 chunks)
 - `sahih-bukhari-03-knowledge` (Book 3, Hadiths 59-134, 77 chunks)
+- `sahih-bukhari-04-wudu` (Book 4, Hadiths 135-247, 113 chunks)
+- `sahih-bukhari-05-ghusl` (Book 5, Hadiths 248-293, 46 chunks)
+- `sahih-bukhari-06-hayd` (Book 6, Hadiths 294-333, 37 chunks)
+- `sahih-bukhari-07-tayammum` (Book 7, Hadiths 334-348, 16 chunks)
 
 ---
 
@@ -128,5 +132,5 @@ Open n8n's **Chat** panel and run 3 distinct tests:
 ---
 
 ## 5. Wrap-Up / Call to Action
-- Point viewers to `https://github.com/warifmust/maktabah-knowledge-base` to grab **Hisnul Muslim**, **An-Nawawi's 40 Hadith**, and **Sahih al-Bukhari (Books 1-3)** right away.
+- Point viewers to `https://github.com/warifmust/maktabah-knowledge-base` to grab **Hisnul Muslim**, **An-Nawawi's 40 Hadith**, and **Sahih al-Bukhari (Books 1-7)** right away.
 - Invite community PRs for more verified Islamic texts (Hadith, Dua, Fiqh, Tafsir).
