@@ -1,0 +1,30 @@
+{
+  "id": "sahih-bukhari-09-prayer-times",
+  "name": "Sahih al-Bukhari - Book 9: Times of the Prayers (Kitab Mawaqit as-Salat)",
+  "category": "hadith",
+  "version": "1.0.0",
+  "author": "Imam Muhammad ibn Isma'il al-Bukhari",
+  "description": "Sahih al-Bukhari Book 9 (Kitab Mawaqit as-Salat, Hadiths 522-602) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+  "languages": ["ar", "en"],
+  "chunk_strategy": "entries",
+  "chunk_count": 77,
+  "hadith_range": "522-602",
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-09-prayer-times-v1.0.0/sahih-bukhari-09-prayer-times-v1.0.0.jsonl.gz",
+      "size_bytes": 384667,
+      "sha256": "6499444a9c4bead8632d6e9740f776c74173cc1c5e8b0bcc42e8711cc3986248"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-09-prayer-times-v1.0.0/sahih-bukhari-09-prayer-times-v1.0.0.snapshot",
+      "size_bytes": 900096,
+      "sha256": "9d551533eec827eceb3ef8f39b3d1ab1dc96c7865c613278f9027c8d99ec7668"
+    }
+  }
+}
