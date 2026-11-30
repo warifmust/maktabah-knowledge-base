@@ -150,23 +150,9 @@ Source PDF (Islamic text)
 
 ---
 
-## How to Export & Publish a New KB
+## Requests & Error Reports
 
-1. **Export from `pgvector`:**
-   ```bash
-   python3 scripts/export_pgvector.py <kb-name> -o exports/<kb-name>-v1.0.0.jsonl.gz
-   ```
-2. **(Optional) Generate a Qdrant `.snapshot`:**
-   ```bash
-   python3 scripts/import_qdrant.py exports/<kb-name>-v1.0.0.jsonl.gz --url http://<host>:<port> --snapshot
-   ```
-3. **Add metadata to git:**
-   - Create `kbs/<category>/<kb-id>/manifest.json` (following [`schemas/manifest.schema.json`](schemas/manifest.schema.json)) and `README.md`.
-   - Add the entry to [`catalog.json`](catalog.json).
-4. **Upload the heavy `.jsonl.gz` and `.snapshot` files to a GitHub Release** (never commit them directly to `git`):
-   ```bash
-   gh release create <kb-id>-v1.0.0 exports/<kb-id>-v1.0.0.jsonl.gz exports/<kb-id>-v1.0.0.snapshot
-   ```
+To protect authenticity and Arabic text accuracy, all knowledge bases in this repository are curated and verified by the maintainer. Please open a **GitHub Issue** if you would like to request a book or report any text, harakat, or citation error.
 
 ---
 

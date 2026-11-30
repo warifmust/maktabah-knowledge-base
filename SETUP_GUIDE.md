@@ -136,4 +136,4 @@ Open n8n's **Chat** panel and run 3 distinct tests:
 
 ## 5. Wrap-Up / Call to Action
 - Point viewers to `https://github.com/warifmust/maktabah-knowledge-base` to grab **Hisnul Muslim**, **An-Nawawi's 40 Hadith**, and **Sahih al-Bukhari Volume 1 (Books 1-10)** right away.
-- Invite community PRs for more verified Islamic texts (Hadith, Dua, Fiqh, Tafsir).
+- Invite viewers to open a **GitHub Issue** to request new Islamic books or report any text/citation errors.

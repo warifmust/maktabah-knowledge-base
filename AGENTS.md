@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents working with **Maktabah Knowledge Base** (either importing a knowledge base for a user or contributing a new one).
+Instructions for AI coding agents working with **Maktabah Knowledge Base** (importing a knowledge base for a user, or maintainer publishing workflows).
 
 ## Repository Overview
 
@@ -20,7 +20,7 @@ Instructions for AI coding agents working with **Maktabah Knowledge Base** (eith
    - **Other vector DBs:** Stream `<jsonl_gz>` directly (line 1 is the manifest JSON; lines 2+ are `{id, source, chunk_index, text, metadata, embedding}`).
 3. **Critical embedding rule:** Always remind or configure the user's RAG query pipeline to use the **exact same embedding model and dimension** listed in `manifest.json` (e.g., `openai/text-embedding-3-large` at `dimensions: 1024`, `cosine`). If the user wants a different embedder, re-embed the clean `text` + `metadata` from `.jsonl.gz`.
 
-## Workflow 2: Adding or Updating a Knowledge Base
+## Workflow 2: Adding or Updating a Knowledge Base (Maintainer Only)
 
 1. **Islamic text integrity (strict):**
    - Always verify Arabic UTF-8 encoding and harakat before embedding.
