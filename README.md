@@ -4,20 +4,43 @@ Open-source, plug-and-play Islamic RAG knowledge bases (**Hadith, Dua, Fiqh, Taf
 
 ## Available Knowledge Bases
 
-| ID | Title | Category | Languages | Chunks | Embedder | Vectors | Release |
-| :--- | :--- | :--- | :--- | ---: | :--- | :--- | :--- |
-| `hisnul-muslim` | [Hisnul Muslim (Fortress of the Muslim)](kbs/dua/hisnul-muslim/README.md) | Dua | Arabic, English | 223 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`hisnul-muslim-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/hisnul-muslim-v1.0.0) |
-| `nawawi-40` | [An-Nawawi's 40 Hadith (with Commentary)](kbs/hadith/nawawi-40/README.md) | Hadith | Arabic, English | 182 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`nawawi-40-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/nawawi-40-v1.0.0) |
-| `sahih-bukhari-01-revelation` | [Sahih al-Bukhari, Book 1: Revelation (1-7)](kbs/hadith/sahih-bukhari-01-revelation/README.md) | Hadith | Arabic, English | 10 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`sahih-bukhari-01-revelation-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-01-revelation-v1.0.0) |
-| `sahih-bukhari-02-belief` | [Sahih al-Bukhari, Book 2: Belief (8-58)](kbs/hadith/sahih-bukhari-02-belief/README.md) | Hadith | Arabic, English | 51 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`sahih-bukhari-02-belief-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-02-belief-v1.0.0) |
-| `sahih-bukhari-03-knowledge` | [Sahih al-Bukhari, Book 3: Knowledge (59-134)](kbs/hadith/sahih-bukhari-03-knowledge/README.md) | Hadith | Arabic, English | 77 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`sahih-bukhari-03-knowledge-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-03-knowledge-v1.0.0) |
-| `sahih-bukhari-04-wudu` | [Sahih al-Bukhari, Book 4: Ablutions / Wudu (135-247)](kbs/hadith/sahih-bukhari-04-wudu/README.md) | Hadith | Arabic, English | 113 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`sahih-bukhari-04-wudu-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-04-wudu-v1.0.0) |
-| `sahih-bukhari-05-ghusl` | [Sahih al-Bukhari, Book 5: Bathing / Ghusl (248-293)](kbs/hadith/sahih-bukhari-05-ghusl/README.md) | Hadith | Arabic, English | 46 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`sahih-bukhari-05-ghusl-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-05-ghusl-v1.0.0) |
-| `sahih-bukhari-06-hayd` | [Sahih al-Bukhari, Book 6: Menstrual Periods / Hayd (294-333)](kbs/hadith/sahih-bukhari-06-hayd/README.md) | Hadith | Arabic, English | 37 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`sahih-bukhari-06-hayd-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-06-hayd-v1.0.0) |
-| `sahih-bukhari-07-tayammum` | [Sahih al-Bukhari, Book 7: Tayammum (334-348)](kbs/hadith/sahih-bukhari-07-tayammum/README.md) | Hadith | Arabic, English | 16 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`sahih-bukhari-07-tayammum-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-07-tayammum-v1.0.0) |
-| `sahih-bukhari-08-salat` | [Sahih al-Bukhari, Book 8: Prayers / Salat (349-520)](kbs/hadith/sahih-bukhari-08-salat/README.md) | Hadith | Arabic, English | 168 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`sahih-bukhari-08-salat-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-08-salat-v1.0.0) |
-| `sahih-bukhari-09-prayer-times` | [Sahih al-Bukhari, Book 9: Times of the Prayers (522-602)](kbs/hadith/sahih-bukhari-09-prayer-times/README.md) | Hadith | Arabic, English | 77 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`sahih-bukhari-09-prayer-times-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-09-prayer-times-v1.0.0) |
-| `sahih-bukhari-10-adhan` | [Sahih al-Bukhari, Book 10: Call to Prayers / Adhan (603-875)](kbs/hadith/sahih-bukhari-10-adhan/README.md) | Hadith | Arabic, English | 278 | `openai/text-embedding-3-large` | `1024 • Cosine` | [`sahih-bukhari-10-adhan-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-10-adhan-v1.0.0) |
+All KBs use `openai/text-embedding-3-large` (`1024`-dim Cosine) with Arabic + English text unless noted otherwise.
+
+### Standalone Books
+
+| ID | Title | Category | Chunks | Release |
+| :--- | :--- | :--- | ---: | :--- |
+| `hisnul-muslim` | [Hisnul Muslim (Fortress of the Muslim)](kbs/dua/hisnul-muslim/README.md) | Dua | 223 | [`hisnul-muslim-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/hisnul-muslim-v1.0.0) |
+| `nawawi-40` | [An-Nawawi's 40 Hadith (with Commentary)](kbs/hadith/nawawi-40/README.md) | Hadith | 182 | [`nawawi-40-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/nawawi-40-v1.0.0) |
+
+### Multi-Book Collections
+
+<details>
+<summary><strong>Sahih al-Bukhari</strong> - Volume 1, Books 1-10 (10 KBs, 873 chunks)</summary>
+
+| ID | Book / Title | Chunks | Release |
+| :--- | :--- | ---: | :--- |
+| `sahih-bukhari-01-revelation` | [Book 1: Revelation (1-7)](kbs/hadith/sahih-bukhari-01-revelation/README.md) | 10 | [`sahih-bukhari-01-revelation-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-01-revelation-v1.0.0) |
+| `sahih-bukhari-02-belief` | [Book 2: Belief (8-58)](kbs/hadith/sahih-bukhari-02-belief/README.md) | 51 | [`sahih-bukhari-02-belief-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-02-belief-v1.0.0) |
+| `sahih-bukhari-03-knowledge` | [Book 3: Knowledge (59-134)](kbs/hadith/sahih-bukhari-03-knowledge/README.md) | 77 | [`sahih-bukhari-03-knowledge-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-03-knowledge-v1.0.0) |
+| `sahih-bukhari-04-wudu` | [Book 4: Ablutions / Wudu (135-247)](kbs/hadith/sahih-bukhari-04-wudu/README.md) | 113 | [`sahih-bukhari-04-wudu-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-04-wudu-v1.0.0) |
+| `sahih-bukhari-05-ghusl` | [Book 5: Bathing / Ghusl (248-293)](kbs/hadith/sahih-bukhari-05-ghusl/README.md) | 46 | [`sahih-bukhari-05-ghusl-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-05-ghusl-v1.0.0) |
+| `sahih-bukhari-06-hayd` | [Book 6: Menstrual Periods / Hayd (294-333)](kbs/hadith/sahih-bukhari-06-hayd/README.md) | 37 | [`sahih-bukhari-06-hayd-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-06-hayd-v1.0.0) |
+| `sahih-bukhari-07-tayammum` | [Book 7: Tayammum (334-348)](kbs/hadith/sahih-bukhari-07-tayammum/README.md) | 16 | [`sahih-bukhari-07-tayammum-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-07-tayammum-v1.0.0) |
+| `sahih-bukhari-08-salat` | [Book 8: Prayers / Salat (349-520)](kbs/hadith/sahih-bukhari-08-salat/README.md) | 168 | [`sahih-bukhari-08-salat-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-08-salat-v1.0.0) |
+| `sahih-bukhari-09-prayer-times` | [Book 9: Times of the Prayers (522-602)](kbs/hadith/sahih-bukhari-09-prayer-times/README.md) | 77 | [`sahih-bukhari-09-prayer-times-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-09-prayer-times-v1.0.0) |
+| `sahih-bukhari-10-adhan` | [Book 10: Call to Prayers / Adhan (603-875)](kbs/hadith/sahih-bukhari-10-adhan/README.md) | 278 | [`sahih-bukhari-10-adhan-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-10-adhan-v1.0.0) |
+
+</details>
+
+<details>
+<summary><strong>Riyad as-Salihin</strong> - Book 0: Miscellany (1 KB, 717 chunks)</summary>
+
+| ID | Book / Title | Chunks | Release |
+| :--- | :--- | ---: | :--- |
+| `riyad-as-salihin-00-miscellany` | [Book 0: The Book of Miscellany (1-679)](kbs/hadith/riyad-as-salihin-00-miscellany/README.md) | 717 | [`riyad-as-salihin-00-miscellany-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/riyad-as-salihin-00-miscellany-v1.0.0) |
+
+</details>
 
 See [`catalog.json`](catalog.json) for the machine-readable registry of all KBs, and [`SETUP_GUIDE.md`](SETUP_GUIDE.md) for a step-by-step walkthrough with **Qdrant + n8n**.
 
@@ -125,26 +148,26 @@ with gzip.open("hisnul-muslim-v1.0.0.jsonl.gz", "rt", encoding="utf-8") as f:
 Every knowledge base in this repository goes through a verified ingestion, grounding, and packaging pipeline powered by [Agenta](https://github.com/warifmust/agenta) before release:
 
 ```text
-Source PDF (Islamic text)
-  └─▶ 1. Prepare & Trim       (remove cover/intro/transliteration-guide pages)
-        └─▶ 2. Vision OCR     (clean UTF-8 Arabic with full harakat + English)
-              └─▶ 3. Chunk & Embed  (Agenta RAG -> pgvector, 1024-dim Cosine)
-                    └─▶ 4. Grounding & QA   (test with an Agenta agent)
+Authoritative Islamic Source (Verified Digital JSON or Source PDF)
+  └─▶ 1. Prepare & Verify    (align numbering/citations or trim non-content PDF pages)
+        └─▶ 2. Extract Text  (Verified UTF-8 JSON or Vision OCR for Arabic + harakat)
+              └─▶ 3. Chunk, Enrich & Embed  (Agenta RAG -> pgvector + structured metadata)
+                    └─▶ 4. Grounding & QA   (Agenta agent tests + maintainer cross-reference)
                           └─▶ 5. Export & Verify  (.jsonl.gz + Qdrant .snapshot + SHA-256)
                                 └─▶ 6. Publish Release  (GitHub Releases + catalog.json)
 ```
 
-1. **Source Preparation:** Trim non-content pages (covers, tables of contents, transliteration guides) so only authentic source material and commentary are indexed.
-2. **Vision OCR for Arabic Accuracy:** Plain PDF text extractors often scramble RTL Arabic letters or drop harakat. Each page is rendered and extracted via vision OCR (`agenta knowledge add --ocr ...`) with a page-1 preview check before processing the full book.
-3. **Structure-Aware Chunking & Embedding (Agenta RAG):**
-   - Numbered collections (e.g., *Hisnul Muslim*) use `--chunk-strategy entries` so each supplication stays atomic with its section header attached.
+1. **Source Preparation & Verification:** Verify edition authenticity and standard numbering (e.g., Sunnah.com reference alignment for major Hadith collections), or trim non-content pages (covers, tables of contents, transliteration guides) from PDF editions so only authentic source material and commentary are indexed.
+2. **Text Extraction (Verified JSON or Vision OCR):**
+   - **Verified Digital Sources (JSON):** Preferred for major Hadith collections (e.g., *Sahih al-Bukhari*, *Riyad as-Salihin*) to ensure zero Arabic OCR typos, clean UTF-8 harakat, and accurate narrator and citation fields.
+   - **Vision OCR (PDF):** Used for curated print/PDF editions without clean digital Arabic text (e.g., *Hisnul Muslim*, *An-Nawawi's 40 Hadith with Commentary*). Pages are extracted via vision OCR (`agenta knowledge add --ocr ...`) with a page-1 preview check before processing the full book.
+3. **Structure-Aware Chunking, Metadata & Embedding (Agenta RAG):**
+   - Numbered collections (e.g., *Hisnul Muslim*, *Sahih al-Bukhari*, *Riyad as-Salihin*) use `--chunk-strategy entries` so each entry stays atomic with its header and citation attached (with long hadiths safely split into numbered parts).
    - Multi-page commentary books (e.g., *An-Nawawi's 40 Hadith*) use `--chunk-strategy words` (350 words, 40-word overlap).
-   - Chunks are embedded into `pgvector` using `openai/text-embedding-3-large` (`1024`-dim, Cosine).
-4. **Grounding & Retrieval QA (Agenta Agent):** Before publishing, each KB is attached to a dedicated Agenta agent and tested against:
-   - Exact Arabic + harakat and translation fidelity with page citations
-   - Synonym and spelling variations (e.g., *sujud* / *sujood*)
-   - Cross-lingual queries (e.g., Malay or Arabic queries against English + Arabic KBs)
-   - Out-of-scope anti-hallucination checks (confirming the agent refuses to fabricate)
+   - Chunks are embedded into `pgvector` using `openai/text-embedding-3-large` (`1024`-dim, Cosine) and enriched with flat structured JSONB metadata (`collection`, `book_*`, `hadith_number`, `narrator`, `reference`, `source_url`) verified at 100% chunk coverage.
+4. **Two-Layer Grounding & Retrieval QA (Agent + Maintainer Cross-Reference):** Before publishing, each KB is verified in two stages:
+   - **Agent QA (Agenta):** Attached to a dedicated Agenta agent and tested for exact Arabic + English fidelity, start/middle/end and long-hadith retrieval, synonym and cross-lingual queries (e.g., Malay or Arabic queries against English + Arabic KBs), and out-of-scope anti-hallucination checks.
+   - **Maintainer Cross-Reference:** Manually spot-checked by the maintainer against authoritative references (e.g., Sunnah.com and print editions) to confirm verbatim text, narrator, and citation accuracy.
 5. **Portable Export & Cross-DB Verification:** Exported from `pgvector` into a database-agnostic `.jsonl.gz` bundle, imported into **Qdrant** (zero re-embedding) to verify cross-DB portability and generate a 1-command `.snapshot`.
 6. **Release & Catalog Update:** Heavy vector artifacts are uploaded to GitHub Releases with SHA-256 checksums, and `manifest.json` + `catalog.json` are updated in `git`.
 

@@ -349,6 +349,35 @@
           "sha256": "288889afe8ecb1ff2507d40b531549307f9998cc9f1a92ea1994089bd4765003"
         }
       }
+    },
+    {
+      "id": "riyad-as-salihin-00-miscellany",
+      "name": "Riyad as-Salihin - Book 0: The Book of Miscellany (Kitab al-Muqaddimat)",
+      "category": "hadith",
+      "version": "1.0.0",
+      "description": "Riyad as-Salihin Book 0 (The Book of Miscellany / Kitab al-Muqaddimat, Hadiths 1-679) covering Sincerity, Repentance, Patience, Truthfulness, Watchfulness (Muraqaba), Piety, Trust in Allah, and foundational character traits with verified digital Arabic text, English translation, and structured Hadith metadata.",
+      "languages": ["ar", "en"],
+      "chunk_count": 717,
+      "embedding": {
+        "model": "openai/text-embedding-3-large",
+        "provider_hint": "openrouter:openai/text-embedding-3-large",
+        "dimension": 1024,
+        "distance": "cosine"
+      },
+      "manifest_path": "kbs/hadith/riyad-as-salihin-00-miscellany/manifest.json",
+      "release_tag": "riyad-as-salihin-00-miscellany-v1.0.0",
+      "artifacts": {
+        "jsonl_gz": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/riyad-as-salihin-00-miscellany-v1.0.0/riyad-as-salihin-00-miscellany-v1.0.0.jsonl.gz",
+          "size_bytes": 3559956,
+          "sha256": "69fc0ea700da9cb7d66fb53c74c48974c0ae30d31f94ed8ddb37a033de03e41f"
+        },
+        "qdrant_snapshot": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/riyad-as-salihin-00-miscellany-v1.0.0/riyad-as-salihin-00-miscellany-v1.0.0.snapshot",
+          "size_bytes": 7593984,
+          "sha256": "edebc9a55fbf48933c1ea026e136dba346340ab8e42fe706d2338acfc93244cc"
+        }
+      }
     }
   ]
 }
