@@ -380,6 +380,35 @@
       }
     },
     {
+      "id": "sahih-bukhari-12-fear-prayer",
+      "name": "Sahih al-Bukhari - Book 12: Fear Prayer (Kitab Salat al-Khawf)",
+      "category": "hadith",
+      "version": "1.0.0",
+      "description": "Sahih al-Bukhari Book 12 (Fear Prayer / Kitab Salat al-Khawf, Hadiths 942-947) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+      "languages": ["ar", "en"],
+      "chunk_count": 6,
+      "embedding": {
+        "model": "openai/text-embedding-3-large",
+        "provider_hint": "openrouter:openai/text-embedding-3-large",
+        "dimension": 1024,
+        "distance": "cosine"
+      },
+      "manifest_path": "kbs/hadith/sahih-bukhari-12-fear-prayer/manifest.json",
+      "release_tag": "sahih-bukhari-12-fear-prayer-v1.0.0",
+      "artifacts": {
+        "jsonl_gz": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-12-fear-prayer-v1.0.0/sahih-bukhari-12-fear-prayer-v1.0.0.jsonl.gz",
+          "size_bytes": 32824,
+          "sha256": "590011960b826747c6c7a41fbc713df46bf610e4d90ce8af3fd22372740cbed3"
+        },
+        "qdrant_snapshot": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-12-fear-prayer-v1.0.0/sahih-bukhari-12-fear-prayer-v1.0.0.snapshot",
+          "size_bytes": 121856,
+          "sha256": "4968d3d4730e7659f120ae8c8c4c802b499a4cc700e91c8074b3240fac52fd79"
+        }
+      }
+    },
+    {
       "id": "riyad-as-salihin-00-miscellany",
       "name": "Riyad as-Salihin - Book 0: The Book of Miscellany (Kitab al-Muqaddimat)",
       "category": "hadith",
