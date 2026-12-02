@@ -6,6 +6,7 @@
 - **Languages:** Arabic (verified digital UTF-8 text) + English translation
 - **Chunks:** `717` entry chunks with structured metadata (`100%` metadata coverage)
 - **Embeddings:** `openai/text-embedding-3-large` (`1024`-dim, Cosine)
+- **QA Report:** [QA.md](QA.md) (`10 / 10` passed, verified against Sunnah.com)
 
 Covers foundational chapters including Sincerity and Purity of Intention, Repentance, Patience, Truthfulness, Watchfulness (Muraqaba), Piety (Taqwa), Certainty and Trust in Allah, and core prophetic manners.
 

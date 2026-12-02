@@ -38,7 +38,7 @@ All KBs use `openai/text-embedding-3-large` (`1024`-dim Cosine) with Arabic + En
 
 | ID | Book / Title | Chunks | Release |
 | :--- | :--- | ---: | :--- |
-| `riyad-as-salihin-00-miscellany` | [Book 0: The Book of Miscellany (1-679)](kbs/hadith/riyad-as-salihin-00-miscellany/README.md) | 717 | [`riyad-as-salihin-00-miscellany-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/riyad-as-salihin-00-miscellany-v1.0.0) |
+| `riyad-as-salihin-00-miscellany` | [Book 0: The Book of Miscellany (1-679)](kbs/hadith/riyad-as-salihin-00-miscellany/README.md) ([QA](kbs/hadith/riyad-as-salihin-00-miscellany/QA.md)) | 717 | [`riyad-as-salihin-00-miscellany-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/riyad-as-salihin-00-miscellany-v1.0.0) |
 
 </details>
 
