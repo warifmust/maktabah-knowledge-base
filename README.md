@@ -16,7 +16,7 @@ All KBs use `openai/text-embedding-3-large` (`1024`-dim Cosine) with Arabic + En
 ### Multi-Book Collections
 
 <details>
-<summary><strong>Sahih al-Bukhari</strong> - Volume 1, Books 1-10 (10 KBs, 873 chunks)</summary>
+<summary><strong>Sahih al-Bukhari</strong> - Books 1-11 (11 KBs, 938 chunks)</summary>
 
 | ID | Book / Title | Chunks | Release |
 | :--- | :--- | ---: | :--- |
@@ -30,6 +30,7 @@ All KBs use `openai/text-embedding-3-large` (`1024`-dim Cosine) with Arabic + En
 | `sahih-bukhari-08-salat` | [Book 8: Prayers / Salat (349-520)](kbs/hadith/sahih-bukhari-08-salat/README.md) | 168 | [`sahih-bukhari-08-salat-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-08-salat-v1.0.0) |
 | `sahih-bukhari-09-prayer-times` | [Book 9: Times of the Prayers (522-602)](kbs/hadith/sahih-bukhari-09-prayer-times/README.md) | 77 | [`sahih-bukhari-09-prayer-times-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-09-prayer-times-v1.0.0) |
 | `sahih-bukhari-10-adhan` | [Book 10: Call to Prayers / Adhan (603-875)](kbs/hadith/sahih-bukhari-10-adhan/README.md) | 278 | [`sahih-bukhari-10-adhan-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-10-adhan-v1.0.0) |
+| `sahih-bukhari-11-jumuah` | [Book 11: Friday Prayer / Jumu'ah (876-941)](kbs/hadith/sahih-bukhari-11-jumuah/README.md) ([QA](kbs/hadith/sahih-bukhari-11-jumuah/QA.md)) | 65 | [`sahih-bukhari-11-jumuah-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-11-jumuah-v1.0.0) |
 
 </details>
 

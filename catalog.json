@@ -351,6 +351,35 @@
       }
     },
     {
+      "id": "sahih-bukhari-11-jumuah",
+      "name": "Sahih al-Bukhari - Book 11: Friday Prayer (Kitab al-Jumu'ah)",
+      "category": "hadith",
+      "version": "1.0.0",
+      "description": "Sahih al-Bukhari Book 11 (Friday Prayer / Kitab al-Jumu'ah, Hadiths 876-941) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+      "languages": ["ar", "en"],
+      "chunk_count": 65,
+      "embedding": {
+        "model": "openai/text-embedding-3-large",
+        "provider_hint": "openrouter:openai/text-embedding-3-large",
+        "dimension": 1024,
+        "distance": "cosine"
+      },
+      "manifest_path": "kbs/hadith/sahih-bukhari-11-jumuah/manifest.json",
+      "release_tag": "sahih-bukhari-11-jumuah-v1.0.0",
+      "artifacts": {
+        "jsonl_gz": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-11-jumuah-v1.0.0/sahih-bukhari-11-jumuah-v1.0.0.jsonl.gz",
+          "size_bytes": 323658,
+          "sha256": "ef97eb64a556a95055afcbff5b2834b45c79c65664dedaf6666f59a6d99e69bb"
+        },
+        "qdrant_snapshot": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-11-jumuah-v1.0.0/sahih-bukhari-11-jumuah-v1.0.0.snapshot",
+          "size_bytes": 756224,
+          "sha256": "6532bae1c53dac087d46e3390bfaad978d3965c5c4163fef8194042659c4c36d"
+        }
+      }
+    },
+    {
       "id": "riyad-as-salihin-00-miscellany",
       "name": "Riyad as-Salihin - Book 0: The Book of Miscellany (Kitab al-Muqaddimat)",
       "category": "hadith",
