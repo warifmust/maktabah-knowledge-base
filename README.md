@@ -16,7 +16,7 @@ All KBs use `openai/text-embedding-3-large` (`1024`-dim Cosine) with Arabic + En
 ### Multi-Book Collections
 
 <details>
-<summary><strong>Sahih al-Bukhari</strong> - Books 1-12 (12 KBs, 944 chunks)</summary>
+<summary><strong>Sahih al-Bukhari</strong> - Books 1-13 (13 KBs, 981 chunks)</summary>
 
 | ID | Book / Title | Chunks | Release |
 | :--- | :--- | ---: | :--- |
@@ -32,6 +32,7 @@ All KBs use `openai/text-embedding-3-large` (`1024`-dim Cosine) with Arabic + En
 | `sahih-bukhari-10-adhan` | [Book 10: Call to Prayers / Adhan (603-875)](kbs/hadith/sahih-bukhari-10-adhan/README.md) | 278 | [`sahih-bukhari-10-adhan-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-10-adhan-v1.0.0) |
 | `sahih-bukhari-11-jumuah` | [Book 11: Friday Prayer / Jumu'ah (876-941)](kbs/hadith/sahih-bukhari-11-jumuah/README.md) ([QA](kbs/hadith/sahih-bukhari-11-jumuah/QA.md)) | 65 | [`sahih-bukhari-11-jumuah-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-11-jumuah-v1.0.0) |
 | `sahih-bukhari-12-fear-prayer` | [Book 12: Fear Prayer / Salat al-Khawf (942-947)](kbs/hadith/sahih-bukhari-12-fear-prayer/README.md) ([QA](kbs/hadith/sahih-bukhari-12-fear-prayer/QA.md)) | 6 | [`sahih-bukhari-12-fear-prayer-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-12-fear-prayer-v1.0.0) |
+| `sahih-bukhari-13-eids` | [Book 13: The Two Festivals / Eids (948-989)](kbs/hadith/sahih-bukhari-13-eids/README.md) ([QA](kbs/hadith/sahih-bukhari-13-eids/QA.md)) | 37 | [`sahih-bukhari-13-eids-v1.0.0`](https://github.com/warifmust/maktabah-knowledge-base/releases/tag/sahih-bukhari-13-eids-v1.0.0) |
 
 </details>
 

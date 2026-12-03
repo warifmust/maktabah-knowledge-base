@@ -409,6 +409,35 @@
       }
     },
     {
+      "id": "sahih-bukhari-13-eids",
+      "name": "Sahih al-Bukhari - Book 13: The Two Festivals (Kitab al-'Idayn)",
+      "category": "hadith",
+      "version": "1.0.0",
+      "description": "Sahih al-Bukhari Book 13 (The Two Festivals / Eids, Hadiths 948-989) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+      "languages": ["ar", "en"],
+      "chunk_count": 37,
+      "embedding": {
+        "model": "openai/text-embedding-3-large",
+        "provider_hint": "openrouter:openai/text-embedding-3-large",
+        "dimension": 1024,
+        "distance": "cosine"
+      },
+      "manifest_path": "kbs/hadith/sahih-bukhari-13-eids/manifest.json",
+      "release_tag": "sahih-bukhari-13-eids-v1.0.0",
+      "artifacts": {
+        "jsonl_gz": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-13-eids-v1.0.0/sahih-bukhari-13-eids-v1.0.0.jsonl.gz",
+          "size_bytes": 191029,
+          "sha256": "62af69ce3b487f3b6df383c3d9c9311c23fccb5e08a38ffa6ddcdc73568d6255"
+        },
+        "qdrant_snapshot": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-13-eids-v1.0.0/sahih-bukhari-13-eids-v1.0.0.snapshot",
+          "size_bytes": 481792,
+          "sha256": "d3dbd4b0755b99031421cc055fb93cb048fc30a7dde2758736537da6a4f5035b"
+        }
+      }
+    },
+    {
       "id": "riyad-as-salihin-00-miscellany",
       "name": "Riyad as-Salihin - Book 0: The Book of Miscellany (Kitab al-Muqaddimat)",
       "category": "hadith",
