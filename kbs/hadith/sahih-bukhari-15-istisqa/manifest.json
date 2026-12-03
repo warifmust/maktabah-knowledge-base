@@ -1,0 +1,30 @@
+{
+  "id": "sahih-bukhari-15-istisqa",
+  "name": "Sahih al-Bukhari - Book 15: Invoking Allah for Rain (Kitab al-Istisqa)",
+  "category": "hadith",
+  "version": "1.0.0",
+  "author": "Imam Muhammad ibn Isma'il al-Bukhari",
+  "description": "Sahih al-Bukhari Book 15 (Invoking Allah for Rain / Kitab al-Istisqa, Hadiths 1005-1039) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+  "languages": ["ar", "en"],
+  "chunk_strategy": "entries",
+  "chunk_count": 35,
+  "hadith_range": "1005-1039",
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-15-istisqa-v1.0.0/sahih-bukhari-15-istisqa-v1.0.0.jsonl.gz",
+      "size_bytes": 176773,
+      "sha256": "9fe039221f00f8f11355ab6c9ecbc873c6b1d76f4d8c37ecec1562251fcdb3f8"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-15-istisqa-v1.0.0/sahih-bukhari-15-istisqa-v1.0.0.snapshot",
+      "size_bytes": 457216,
+      "sha256": "6f8cdf43dc83051e0485534ec5ae03af7fe09b47a19e5644a843dc0df195c87b"
+    }
+  }
+}
