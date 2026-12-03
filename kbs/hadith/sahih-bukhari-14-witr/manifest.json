@@ -1,0 +1,30 @@
+{
+  "id": "sahih-bukhari-14-witr",
+  "name": "Sahih al-Bukhari - Book 14: Witr Prayer (Kitab al-Witr)",
+  "category": "hadith",
+  "version": "1.0.0",
+  "author": "Imam Muhammad ibn Isma'il al-Bukhari",
+  "description": "Sahih al-Bukhari Book 14 (Witr Prayer / Kitab al-Witr, Hadiths 990-1004) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+  "languages": ["ar", "en"],
+  "chunk_strategy": "entries",
+  "chunk_count": 15,
+  "hadith_range": "990-1004",
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-14-witr-v1.0.0/sahih-bukhari-14-witr-v1.0.0.jsonl.gz",
+      "size_bytes": 75221,
+      "sha256": "3352b4055791eba878c0c03d981200a7cbd88b8c307347a98ff38974e6d00bfb"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-14-witr-v1.0.0/sahih-bukhari-14-witr-v1.0.0.snapshot",
+      "size_bytes": 207872,
+      "sha256": "59deebbbbfb87837d63e5152e9dcc648acfaf7eaa7d00311208813138cc673c2"
+    }
+  }
+}
