@@ -1,0 +1,33 @@
+{
+  "id": "sahih-bukhari-18-taqsir",
+  "name": "Sahih al-Bukhari - Book 18: Shortening the Prayers (Kitab al-Taqsir)",
+  "category": "hadith",
+  "version": "1.0.0",
+  "author": "Imam Muhammad ibn Isma'il al-Bukhari",
+  "description": "Sahih al-Bukhari Book 18 (Shortening the Prayers / Kitab al-Taqsir, Hadiths 1080-1119) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "chunk_strategy": "entries",
+  "chunk_count": 39,
+  "hadith_range": "1080-1119",
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-18-taqsir-v1.0.0/sahih-bukhari-18-taqsir-v1.0.0.jsonl.gz",
+      "size_bytes": 189011,
+      "sha256": "383b3a67878f7ac15bfc8448511dcddc7f32de35fd7637b2b664136357f389d8"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-18-taqsir-v1.0.0/sahih-bukhari-18-taqsir-v1.0.0.snapshot",
+      "size_bytes": 473600,
+      "sha256": "73004ce09833f1d2a390df25a5ba2ba7c9e3813b3870c1f81efd59eaef2abaa0"
+    }
+  }
+}

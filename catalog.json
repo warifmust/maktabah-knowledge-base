@@ -9,7 +9,10 @@
       "category": "dua",
       "version": "1.0.0",
       "description": "Authentic daily supplications (dua & dhikr) from the Quran and Sunnah with full Arabic harakat, transliteration, and English translation.",
-      "languages": ["ar", "en"],
+      "languages": [
+        "ar",
+        "en"
+      ],
       "chunk_count": 223,
       "embedding": {
         "model": "openai/text-embedding-3-large",
@@ -37,7 +40,10 @@
       "category": "hadith",
       "version": "1.0.0",
       "description": "Imam an-Nawawi's classic collection of 42 foundational Prophetic traditions with Arabic text, English translation, and scholarly commentary.",
-      "languages": ["ar", "en"],
+      "languages": [
+        "ar",
+        "en"
+      ],
       "chunk_count": 182,
       "embedding": {
         "model": "openai/text-embedding-3-large",
@@ -66,7 +72,10 @@
       "category": "hadith",
       "version": "1.0.0",
       "description": "Sahih al-Bukhari Book 1 (Kitab Bad' al-Wahy, Hadiths 1-7) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
-      "languages": ["ar", "en"],
+      "languages": [
+        "ar",
+        "en"
+      ],
       "chunk_count": 10,
       "embedding": {
         "model": "openai/text-embedding-3-large",
@@ -95,7 +104,10 @@
       "category": "hadith",
       "version": "1.0.0",
       "description": "Sahih al-Bukhari Book 2 (Kitab al-Iman, Hadiths 8-58) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
-      "languages": ["ar", "en"],
+      "languages": [
+        "ar",
+        "en"
+      ],
       "chunk_count": 51,
       "embedding": {
         "model": "openai/text-embedding-3-large",
@@ -124,7 +136,10 @@
       "category": "hadith",
       "version": "1.0.0",
       "description": "Sahih al-Bukhari Book 3 (Kitab al-Ilm, Hadiths 59-134) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
-      "languages": ["ar", "en"],
+      "languages": [
+        "ar",
+        "en"
+      ],
       "chunk_count": 77,
       "embedding": {
         "model": "openai/text-embedding-3-large",
@@ -153,7 +168,10 @@
       "category": "hadith",
       "version": "1.0.0",
       "description": "Sahih al-Bukhari Book 4 (Kitab al-Wudu, Hadiths 135-247) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
-      "languages": ["ar", "en"],
+      "languages": [
+        "ar",
+        "en"
+      ],
       "chunk_count": 113,
       "embedding": {
         "model": "openai/text-embedding-3-large",
@@ -182,7 +200,10 @@
       "category": "hadith",
       "version": "1.0.0",
       "description": "Sahih al-Bukhari Book 5 (Kitab al-Ghusl, Hadiths 248-293) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
-      "languages": ["ar", "en"],
+      "languages": [
+        "ar",
+        "en"
+      ],
       "chunk_count": 46,
       "embedding": {
         "model": "openai/text-embedding-3-large",
@@ -211,7 +232,10 @@
       "category": "hadith",
       "version": "1.0.0",
       "description": "Sahih al-Bukhari Book 6 (Kitab al-Hayd, Hadiths 294-333) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
-      "languages": ["ar", "en"],
+      "languages": [
+        "ar",
+        "en"
+      ],
       "chunk_count": 37,
       "embedding": {
         "model": "openai/text-embedding-3-large",
@@ -240,7 +264,10 @@
       "category": "hadith",
       "version": "1.0.0",
       "description": "Sahih al-Bukhari Book 7 (Kitab at-Tayammum, Hadiths 334-348) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
-      "languages": ["ar", "en"],
+      "languages": [
+        "ar",
+        "en"
+      ],
       "chunk_count": 16,
       "embedding": {
         "model": "openai/text-embedding-3-large",
@@ -269,7 +296,10 @@
       "category": "hadith",
       "version": "1.0.0",
       "description": "Sahih al-Bukhari Book 8 (Kitab as-Salat, Hadiths 349-520) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
-      "languages": ["ar", "en"],
+      "languages": [
+        "ar",
+        "en"
+      ],
       "chunk_count": 168,
       "embedding": {
         "model": "openai/text-embedding-3-large",
@@ -298,7 +328,10 @@
       "category": "hadith",
       "version": "1.0.0",
       "description": "Sahih al-Bukhari Book 9 (Kitab Mawaqit as-Salat, Hadiths 522-602) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
-      "languages": ["ar", "en"],
+      "languages": [
+        "ar",
+        "en"
+      ],
       "chunk_count": 77,
       "embedding": {
         "model": "openai/text-embedding-3-large",
@@ -327,7 +360,10 @@
       "category": "hadith",
       "version": "1.0.0",
       "description": "Sahih al-Bukhari Book 10 (Kitab al-Adhan, Hadiths 603-875) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
-      "languages": ["ar", "en"],
+      "languages": [
+        "ar",
+        "en"
+      ],
       "chunk_count": 278,
       "embedding": {
         "model": "openai/text-embedding-3-large",
@@ -356,7 +392,10 @@
       "category": "hadith",
       "version": "1.0.0",
       "description": "Sahih al-Bukhari Book 11 (Friday Prayer / Kitab al-Jumu'ah, Hadiths 876-941) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
-      "languages": ["ar", "en"],
+      "languages": [
+        "ar",
+        "en"
+      ],
       "chunk_count": 65,
       "embedding": {
         "model": "openai/text-embedding-3-large",
@@ -385,7 +424,10 @@
       "category": "hadith",
       "version": "1.0.0",
       "description": "Sahih al-Bukhari Book 12 (Fear Prayer / Kitab Salat al-Khawf, Hadiths 942-947) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
-      "languages": ["ar", "en"],
+      "languages": [
+        "ar",
+        "en"
+      ],
       "chunk_count": 6,
       "embedding": {
         "model": "openai/text-embedding-3-large",
@@ -414,7 +456,10 @@
       "category": "hadith",
       "version": "1.0.0",
       "description": "Sahih al-Bukhari Book 13 (The Two Festivals / Eids, Hadiths 948-989) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
-      "languages": ["ar", "en"],
+      "languages": [
+        "ar",
+        "en"
+      ],
       "chunk_count": 37,
       "embedding": {
         "model": "openai/text-embedding-3-large",
@@ -443,7 +488,10 @@
       "category": "hadith",
       "version": "1.0.0",
       "description": "Sahih al-Bukhari Book 14 (Witr Prayer / Kitab al-Witr, Hadiths 990-1004) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
-      "languages": ["ar", "en"],
+      "languages": [
+        "ar",
+        "en"
+      ],
       "chunk_count": 15,
       "embedding": {
         "model": "openai/text-embedding-3-large",
@@ -472,7 +520,10 @@
       "category": "hadith",
       "version": "1.0.0",
       "description": "Sahih al-Bukhari Book 15 (Invoking Allah for Rain / Kitab al-Istisqa, Hadiths 1005-1039) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
-      "languages": ["ar", "en"],
+      "languages": [
+        "ar",
+        "en"
+      ],
       "chunk_count": 35,
       "embedding": {
         "model": "openai/text-embedding-3-large",
@@ -496,12 +547,111 @@
       }
     },
     {
+      "id": "sahih-bukhari-16-eclipses",
+      "name": "Sahih al-Bukhari - Book 16: Eclipses (Kitab al-Kusuf)",
+      "category": "hadith",
+      "version": "1.0.0",
+      "description": "Sahih al-Bukhari Book 16 (Eclipses / Kitab al-Kusuf, Hadiths 1040-1066) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "chunk_count": 24,
+      "embedding": {
+        "model": "openai/text-embedding-3-large",
+        "provider_hint": "openrouter:openai/text-embedding-3-large",
+        "dimension": 1024,
+        "distance": "cosine"
+      },
+      "manifest_path": "kbs/hadith/sahih-bukhari-16-eclipses/manifest.json",
+      "release_tag": "sahih-bukhari-16-eclipses-v1.0.0",
+      "artifacts": {
+        "jsonl_gz": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-16-eclipses-v1.0.0/sahih-bukhari-16-eclipses-v1.0.0.jsonl.gz",
+          "size_bytes": 126750,
+          "sha256": "bd293ac57925016cdbb7b0fe6ba02d7824b2299a5e502502732ef8970362e780"
+        },
+        "qdrant_snapshot": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-16-eclipses-v1.0.0/sahih-bukhari-16-eclipses-v1.0.0.snapshot",
+          "size_bytes": 338944,
+          "sha256": "4d471c5316fe42fcb38706200c82e4bfed94de1ffb53bf0b6eb00637b1ec697a"
+        }
+      }
+    },
+    {
+      "id": "sahih-bukhari-17-sujud-quran",
+      "name": "Sahih al-Bukhari - Book 17: Prostration During Recital of Qur'an (Kitab Sujud al-Qur'an)",
+      "category": "hadith",
+      "version": "1.0.0",
+      "description": "Sahih al-Bukhari Book 17 (Prostration During Recital of Qur'an / Kitab Sujud al-Qur'an, Hadiths 1067-1079) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "chunk_count": 15,
+      "embedding": {
+        "model": "openai/text-embedding-3-large",
+        "provider_hint": "openrouter:openai/text-embedding-3-large",
+        "dimension": 1024,
+        "distance": "cosine"
+      },
+      "manifest_path": "kbs/hadith/sahih-bukhari-17-sujud-quran/manifest.json",
+      "release_tag": "sahih-bukhari-17-sujud-quran-v1.0.0",
+      "artifacts": {
+        "jsonl_gz": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-17-sujud-quran-v1.0.0/sahih-bukhari-17-sujud-quran-v1.0.0.jsonl.gz",
+          "size_bytes": 73505,
+          "sha256": "8657a227503b7eb75e715fdbd3cc1c1287e4f8b8a9ef5256bf042cabbe2e2804"
+        },
+        "qdrant_snapshot": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-17-sujud-quran-v1.0.0/sahih-bukhari-17-sujud-quran-v1.0.0.snapshot",
+          "size_bytes": 203776,
+          "sha256": "5702534f20a972ac221160dd034ae36a8ec605a72049eb4f6ab1f2ab0fb3f2a7"
+        }
+      }
+    },
+    {
+      "id": "sahih-bukhari-18-taqsir",
+      "name": "Sahih al-Bukhari - Book 18: Shortening the Prayers (Kitab al-Taqsir)",
+      "category": "hadith",
+      "version": "1.0.0",
+      "description": "Sahih al-Bukhari Book 18 (Shortening the Prayers / Kitab al-Taqsir, Hadiths 1080-1119) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "chunk_count": 39,
+      "embedding": {
+        "model": "openai/text-embedding-3-large",
+        "provider_hint": "openrouter:openai/text-embedding-3-large",
+        "dimension": 1024,
+        "distance": "cosine"
+      },
+      "manifest_path": "kbs/hadith/sahih-bukhari-18-taqsir/manifest.json",
+      "release_tag": "sahih-bukhari-18-taqsir-v1.0.0",
+      "artifacts": {
+        "jsonl_gz": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-18-taqsir-v1.0.0/sahih-bukhari-18-taqsir-v1.0.0.jsonl.gz",
+          "size_bytes": 189011,
+          "sha256": "383b3a67878f7ac15bfc8448511dcddc7f32de35fd7637b2b664136357f389d8"
+        },
+        "qdrant_snapshot": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-18-taqsir-v1.0.0/sahih-bukhari-18-taqsir-v1.0.0.snapshot",
+          "size_bytes": 473600,
+          "sha256": "73004ce09833f1d2a390df25a5ba2ba7c9e3813b3870c1f81efd59eaef2abaa0"
+        }
+      }
+    },
+    {
       "id": "riyad-as-salihin-00-miscellany",
       "name": "Riyad as-Salihin - Book 0: The Book of Miscellany (Kitab al-Muqaddimat)",
       "category": "hadith",
       "version": "1.0.0",
       "description": "Riyad as-Salihin Book 0 (The Book of Miscellany / Kitab al-Muqaddimat, Hadiths 1-679) covering Sincerity, Repentance, Patience, Truthfulness, Watchfulness (Muraqaba), Piety, Trust in Allah, and foundational character traits with verified digital Arabic text, English translation, and structured Hadith metadata.",
-      "languages": ["ar", "en"],
+      "languages": [
+        "ar",
+        "en"
+      ],
       "chunk_count": 717,
       "embedding": {
         "model": "openai/text-embedding-3-large",

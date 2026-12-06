@@ -1,0 +1,33 @@
+{
+  "id": "sahih-bukhari-17-sujud-quran",
+  "name": "Sahih al-Bukhari - Book 17: Prostration During Recital of Qur'an (Kitab Sujud al-Qur'an)",
+  "category": "hadith",
+  "version": "1.0.0",
+  "author": "Imam Muhammad ibn Isma'il al-Bukhari",
+  "description": "Sahih al-Bukhari Book 17 (Prostration During Recital of Qur'an / Kitab Sujud al-Qur'an, Hadiths 1067-1079) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "chunk_strategy": "entries",
+  "chunk_count": 15,
+  "hadith_range": "1067-1079",
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-17-sujud-quran-v1.0.0/sahih-bukhari-17-sujud-quran-v1.0.0.jsonl.gz",
+      "size_bytes": 73505,
+      "sha256": "8657a227503b7eb75e715fdbd3cc1c1287e4f8b8a9ef5256bf042cabbe2e2804"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-17-sujud-quran-v1.0.0/sahih-bukhari-17-sujud-quran-v1.0.0.snapshot",
+      "size_bytes": 203776,
+      "sha256": "5702534f20a972ac221160dd034ae36a8ec605a72049eb4f6ab1f2ab0fb3f2a7"
+    }
+  }
+}

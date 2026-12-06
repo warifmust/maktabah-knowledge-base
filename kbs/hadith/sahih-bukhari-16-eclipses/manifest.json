@@ -1,0 +1,33 @@
+{
+  "id": "sahih-bukhari-16-eclipses",
+  "name": "Sahih al-Bukhari - Book 16: Eclipses (Kitab al-Kusuf)",
+  "category": "hadith",
+  "version": "1.0.0",
+  "author": "Imam Muhammad ibn Isma'il al-Bukhari",
+  "description": "Sahih al-Bukhari Book 16 (Eclipses / Kitab al-Kusuf, Hadiths 1040-1066) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "chunk_strategy": "entries",
+  "chunk_count": 24,
+  "hadith_range": "1040-1066",
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-16-eclipses-v1.0.0/sahih-bukhari-16-eclipses-v1.0.0.jsonl.gz",
+      "size_bytes": 126750,
+      "sha256": "bd293ac57925016cdbb7b0fe6ba02d7824b2299a5e502502732ef8970362e780"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-16-eclipses-v1.0.0/sahih-bukhari-16-eclipses-v1.0.0.snapshot",
+      "size_bytes": 338944,
+      "sha256": "4d471c5316fe42fcb38706200c82e4bfed94de1ffb53bf0b6eb00637b1ec697a"
+    }
+  }
+}
