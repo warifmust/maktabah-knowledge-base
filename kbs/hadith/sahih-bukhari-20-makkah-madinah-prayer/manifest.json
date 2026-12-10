@@ -1,0 +1,33 @@
+{
+  "id": "sahih-bukhari-20-makkah-madinah-prayer",
+  "name": "Sahih al-Bukhari - Book 20: Virtues of Prayer at Masjid Makkah and Madinah",
+  "category": "hadith",
+  "version": "1.0.0",
+  "author": "Imam Muhammad ibn Isma'il al-Bukhari",
+  "description": "Sahih al-Bukhari Book 20 (Virtues of Prayer at Masjid Makkah and Madinah, Hadiths 1188-1197) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "chunk_strategy": "entries",
+  "chunk_count": 9,
+  "hadith_range": "1188-1197",
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-20-makkah-madinah-prayer-v1.0.0/sahih-bukhari-20-makkah-madinah-prayer-v1.0.0.jsonl.gz",
+      "size_bytes": 45778,
+      "sha256": "147842f26b6935c48599e61a6c208dd555b23feb6ebedb1bcaad1c3a6e1a7796"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-20-makkah-madinah-prayer-v1.0.0/sahih-bukhari-20-makkah-madinah-prayer-v1.0.0.snapshot",
+      "size_bytes": 146432,
+      "sha256": "552ea77121cdeab479b81db45630fa8c44268f700a64e2ed353f2643e07ba191"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "sahih-bukhari-19-tahajjud",
+  "name": "Sahih al-Bukhari - Book 19: Prayer at Night (Kitab al-Tahajjud)",
+  "category": "hadith",
+  "version": "1.0.0",
+  "author": "Imam Muhammad ibn Isma'il al-Bukhari",
+  "description": "Sahih al-Bukhari Book 19 (Prayer at Night / Kitab al-Tahajjud, Hadiths 1120-1187) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "chunk_strategy": "entries",
+  "chunk_count": 63,
+  "hadith_range": "1120-1187",
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-19-tahajjud-v1.0.0/sahih-bukhari-19-tahajjud-v1.0.0.jsonl.gz",
+      "size_bytes": 315771,
+      "sha256": "e5818e66de4a0c4414d58c0eb33a9aedd99cf0853464094752f9ae0a1d5c5c86"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-19-tahajjud-v1.0.0/sahih-bukhari-19-tahajjud-v1.0.0.snapshot",
+      "size_bytes": 748032,
+      "sha256": "881aaee686b3a9f18ba29ae700b3d9223200d8a1cc7e11376d67bfd1bce86976"
+    }
+  }
+}
