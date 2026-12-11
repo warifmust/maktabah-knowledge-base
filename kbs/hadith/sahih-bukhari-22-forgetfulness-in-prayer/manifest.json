@@ -1,0 +1,33 @@
+{
+  "id": "sahih-bukhari-22-forgetfulness-in-prayer",
+  "name": "Sahih al-Bukhari - Book 22: Forgetfulness in Prayer (Kitab al-Sahw)",
+  "category": "hadith",
+  "version": "1.0.0",
+  "author": "Imam Muhammad ibn Isma'il al-Bukhari",
+  "description": "Sahih al-Bukhari Book 22 (Forgetfulness in Prayer / Kitab al-Sahw, Hadiths 1224-1236) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "chunk_strategy": "entries",
+  "chunk_count": 13,
+  "hadith_range": "1224-1236",
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-22-forgetfulness-in-prayer-v1.0.0/sahih-bukhari-22-forgetfulness-in-prayer-v1.0.0.jsonl.gz",
+      "size_bytes": 69512,
+      "sha256": "68c3a290693d0883e58626e7fd73ba529b12d71a56396f16ee618d1304d22471"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-22-forgetfulness-in-prayer-v1.0.0/sahih-bukhari-22-forgetfulness-in-prayer-v1.0.0.snapshot",
+      "size_bytes": 207872,
+      "sha256": "65bbb60c44924a9bfe46a1a13ae58ab81ecc1540ace8f1f3a016b9235f9592d1"
+    }
+  }
+}

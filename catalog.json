@@ -707,6 +707,70 @@
       }
     },
     {
+      "id": "sahih-bukhari-21-actions-in-prayer",
+      "name": "Sahih al-Bukhari - Book 21: Actions while Praying (Kitab al-'Amal fi al-Salah)",
+      "category": "hadith",
+      "version": "1.0.0",
+      "description": "Sahih al-Bukhari Book 21 (Actions while Praying / Kitab al-'Amal fi al-Salah, Hadiths 1198-1223) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "chunk_count": 26,
+      "embedding": {
+        "model": "openai/text-embedding-3-large",
+        "provider_hint": "openrouter:openai/text-embedding-3-large",
+        "dimension": 1024,
+        "distance": "cosine"
+      },
+      "manifest_path": "kbs/hadith/sahih-bukhari-21-actions-in-prayer/manifest.json",
+      "release_tag": "sahih-bukhari-21-actions-in-prayer-v1.0.0",
+      "artifacts": {
+        "jsonl_gz": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-21-actions-in-prayer-v1.0.0/sahih-bukhari-21-actions-in-prayer-v1.0.0.jsonl.gz",
+          "size_bytes": 135276,
+          "sha256": "647892f660475beb52490278cc355387814f1c13e0f841be4c7e8a4c1fc33edb"
+        },
+        "qdrant_snapshot": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-21-actions-in-prayer-v1.0.0/sahih-bukhari-21-actions-in-prayer-v1.0.0.snapshot",
+          "size_bytes": 347136,
+          "sha256": "ccb1d6acb766f2b7eefbc9e0e41e6eb92f426efa01572dd345722e582ef5e5ca"
+        }
+      }
+    },
+    {
+      "id": "sahih-bukhari-22-forgetfulness-in-prayer",
+      "name": "Sahih al-Bukhari - Book 22: Forgetfulness in Prayer (Kitab al-Sahw)",
+      "category": "hadith",
+      "version": "1.0.0",
+      "description": "Sahih al-Bukhari Book 22 (Forgetfulness in Prayer / Kitab al-Sahw, Hadiths 1224-1236) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "chunk_count": 13,
+      "embedding": {
+        "model": "openai/text-embedding-3-large",
+        "provider_hint": "openrouter:openai/text-embedding-3-large",
+        "dimension": 1024,
+        "distance": "cosine"
+      },
+      "manifest_path": "kbs/hadith/sahih-bukhari-22-forgetfulness-in-prayer/manifest.json",
+      "release_tag": "sahih-bukhari-22-forgetfulness-in-prayer-v1.0.0",
+      "artifacts": {
+        "jsonl_gz": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-22-forgetfulness-in-prayer-v1.0.0/sahih-bukhari-22-forgetfulness-in-prayer-v1.0.0.jsonl.gz",
+          "size_bytes": 69512,
+          "sha256": "68c3a290693d0883e58626e7fd73ba529b12d71a56396f16ee618d1304d22471"
+        },
+        "qdrant_snapshot": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-22-forgetfulness-in-prayer-v1.0.0/sahih-bukhari-22-forgetfulness-in-prayer-v1.0.0.snapshot",
+          "size_bytes": 207872,
+          "sha256": "65bbb60c44924a9bfe46a1a13ae58ab81ecc1540ace8f1f3a016b9235f9592d1"
+        }
+      }
+    },
+    {
       "id": "riyad-as-salihin-00-miscellany",
       "name": "Riyad as-Salihin - Book 0: The Book of Miscellany (Kitab al-Muqaddimat)",
       "category": "hadith",
