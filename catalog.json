@@ -771,6 +771,102 @@
       }
     },
     {
+      "id": "sahih-bukhari-23-funerals",
+      "name": "Sahih al-Bukhari - Book 23: Funerals (Kitab al-Jana'iz)",
+      "category": "hadith",
+      "version": "1.0.0",
+      "description": "Sahih al-Bukhari Book 23 (Funerals / Kitab al-Jana'iz, Hadiths 1237-1394) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "chunk_count": 148,
+      "embedding": {
+        "model": "openai/text-embedding-3-large",
+        "provider_hint": "openrouter:openai/text-embedding-3-large",
+        "dimension": 1024,
+        "distance": "cosine"
+      },
+      "manifest_path": "kbs/hadith/sahih-bukhari-23-funerals/manifest.json",
+      "release_tag": "sahih-bukhari-23-funerals-v1.0.0",
+      "artifacts": {
+        "jsonl_gz": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-23-funerals-v1.0.0/sahih-bukhari-23-funerals-v1.0.0.jsonl.gz",
+          "size_bytes": 750892,
+          "sha256": "4af78ca67c68af02d3eaee07c3e54cc253a8a330c181c058673d885bbd91a8b9"
+        },
+        "qdrant_snapshot": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-23-funerals-v1.0.0/sahih-bukhari-23-funerals-v1.0.0.snapshot",
+          "size_bytes": 1709056,
+          "sha256": "4ce7daf84c594e35dc2e95950a582458f64e2d0e837bd0c544ccee7c4bfa2206"
+        }
+      }
+    },
+    {
+      "id": "sahih-bukhari-24-zakat",
+      "name": "Sahih al-Bukhari - Book 24: Obligatory Charity Tax (Kitab al-Zakah)",
+      "category": "hadith",
+      "version": "1.0.0",
+      "description": "Sahih al-Bukhari Book 24 (Obligatory Charity Tax / Kitab al-Zakah, Hadiths 1395-1512) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "chunk_count": 112,
+      "embedding": {
+        "model": "openai/text-embedding-3-large",
+        "provider_hint": "openrouter:openai/text-embedding-3-large",
+        "dimension": 1024,
+        "distance": "cosine"
+      },
+      "manifest_path": "kbs/hadith/sahih-bukhari-24-zakat/manifest.json",
+      "release_tag": "sahih-bukhari-24-zakat-v1.0.0",
+      "artifacts": {
+        "jsonl_gz": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-24-zakat-v1.0.0/sahih-bukhari-24-zakat-v1.0.0.jsonl.gz",
+          "size_bytes": 572195,
+          "sha256": "f31fb2fabd459337fc69118ce5aecd9689ff2fdb55f1017fb617138e21150755"
+        },
+        "qdrant_snapshot": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-24-zakat-v1.0.0/sahih-bukhari-24-zakat-v1.0.0.snapshot",
+          "size_bytes": 1314304,
+          "sha256": "cb204beb9e022c25cb521fd6fcff1542931cc70105a3324da187614ac70c67c9"
+        }
+      }
+    },
+    {
+      "id": "sahih-bukhari-25-hajj",
+      "name": "Sahih al-Bukhari - Book 25: Hajj / Pilgrimage (Kitab al-Hajj)",
+      "category": "hadith",
+      "version": "1.0.0",
+      "description": "Sahih al-Bukhari Book 25 (Hajj / Kitab al-Hajj, Hadiths 1513-1772) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "chunk_count": 247,
+      "embedding": {
+        "model": "openai/text-embedding-3-large",
+        "provider_hint": "openrouter:openai/text-embedding-3-large",
+        "dimension": 1024,
+        "distance": "cosine"
+      },
+      "manifest_path": "kbs/hadith/sahih-bukhari-25-hajj/manifest.json",
+      "release_tag": "sahih-bukhari-25-hajj-v1.0.0",
+      "artifacts": {
+        "jsonl_gz": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-25-hajj-v1.0.0/sahih-bukhari-25-hajj-v1.0.0.jsonl.gz",
+          "size_bytes": 1233199,
+          "sha256": "788c27702a6bd15e2addfdfd114873c21e2ddfe4cd37dc146c7778ebddc962dd"
+        },
+        "qdrant_snapshot": {
+          "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-25-hajj-v1.0.0/sahih-bukhari-25-hajj-v1.0.0.snapshot",
+          "size_bytes": 2734592,
+          "sha256": "ffcb17d9313172e19a4a0968c81c243167e098f737b008d1122a57dc648bff90"
+        }
+      }
+    },
+    {
       "id": "riyad-as-salihin-00-miscellany",
       "name": "Riyad as-Salihin - Book 0: The Book of Miscellany (Kitab al-Muqaddimat)",
       "category": "hadith",

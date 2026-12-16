@@ -1,0 +1,33 @@
+{
+  "id": "sahih-bukhari-25-hajj",
+  "name": "Sahih al-Bukhari - Book 25: Hajj / Pilgrimage (Kitab al-Hajj)",
+  "category": "hadith",
+  "version": "1.0.0",
+  "author": "Imam Muhammad ibn Isma'il al-Bukhari",
+  "description": "Sahih al-Bukhari Book 25 (Hajj / Kitab al-Hajj, Hadiths 1513-1772) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "chunk_strategy": "entries",
+  "chunk_count": 247,
+  "hadith_range": "1513-1772",
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-25-hajj-v1.0.0/sahih-bukhari-25-hajj-v1.0.0.jsonl.gz",
+      "size_bytes": 1233199,
+      "sha256": "788c27702a6bd15e2addfdfd114873c21e2ddfe4cd37dc146c7778ebddc962dd"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-25-hajj-v1.0.0/sahih-bukhari-25-hajj-v1.0.0.snapshot",
+      "size_bytes": 2734592,
+      "sha256": "ffcb17d9313172e19a4a0968c81c243167e098f737b008d1122a57dc648bff90"
+    }
+  }
+}

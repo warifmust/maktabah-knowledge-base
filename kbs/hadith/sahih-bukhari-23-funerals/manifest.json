@@ -1,0 +1,33 @@
+{
+  "id": "sahih-bukhari-23-funerals",
+  "name": "Sahih al-Bukhari - Book 23: Funerals (Kitab al-Jana'iz)",
+  "category": "hadith",
+  "version": "1.0.0",
+  "author": "Imam Muhammad ibn Isma'il al-Bukhari",
+  "description": "Sahih al-Bukhari Book 23 (Funerals / Kitab al-Jana'iz, Hadiths 1237-1394) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "chunk_strategy": "entries",
+  "chunk_count": 148,
+  "hadith_range": "1237-1394",
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-23-funerals-v1.0.0/sahih-bukhari-23-funerals-v1.0.0.jsonl.gz",
+      "size_bytes": 750892,
+      "sha256": "4af78ca67c68af02d3eaee07c3e54cc253a8a330c181c058673d885bbd91a8b9"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-23-funerals-v1.0.0/sahih-bukhari-23-funerals-v1.0.0.snapshot",
+      "size_bytes": 1709056,
+      "sha256": "4ce7daf84c594e35dc2e95950a582458f64e2d0e837bd0c544ccee7c4bfa2206"
+    }
+  }
+}
