@@ -1,0 +1,33 @@
+{
+  "id": "sahih-bukhari-26-umrah",
+  "name": "Sahih al-Bukhari - Book 26: 'Umrah / Minor Pilgrimage (Kitab al-'Umrah)",
+  "category": "hadith",
+  "version": "1.0.0",
+  "author": "Imam Muhammad ibn Isma'il al-Bukhari",
+  "description": "Sahih al-Bukhari Book 26 ('Umrah / Kitab al-'Umrah, Hadiths 1773-1805) with verified digital Arabic text (full harakat and isnad), English translation, and structured Hadith metadata.",
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "chunk_strategy": "entries",
+  "chunk_count": 30,
+  "hadith_range": "1773-1805",
+  "embedding": {
+    "model": "openai/text-embedding-3-large",
+    "provider_hint": "openrouter:openai/text-embedding-3-large",
+    "dimension": 1024,
+    "distance": "cosine"
+  },
+  "artifacts": {
+    "jsonl_gz": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-26-umrah-v1.0.0/sahih-bukhari-26-umrah-v1.0.0.jsonl.gz",
+      "size_bytes": 156361,
+      "sha256": "f5285c342fa07e4a6d09b537cf456d8e768369024982fe9e93c4aefe685ff1c1"
+    },
+    "qdrant_snapshot": {
+      "url": "https://github.com/warifmust/maktabah-knowledge-base/releases/download/sahih-bukhari-26-umrah-v1.0.0/sahih-bukhari-26-umrah-v1.0.0.snapshot",
+      "size_bytes": 396288,
+      "sha256": "97e3ede6f8570131f253e43b6a502f03594c8ab735153669b0f722901d7ff856"
+    }
+  }
+}
